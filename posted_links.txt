@@ -1,9 +1,3 @@
-https://wccftech.com/intels-12-and-10-p-core-bartlett-lake-cpus-now-reportedly-run-out-of-the-box-on-msi-z690-and-z790-boards-with-power-limits-unlocked
-https://www.techradar.com/pro/security/tower-records-is-the-latest-major-japanese-firm-to-be-hit-with-a-data-breach
-https://www.videogameschronicle.com/news/resident-evil-creator-shinji-mikami-says-he-wishes-ai-would-disappear-entirely-but-that-he-experiments-with-it-as-a-tool
-https://insider-gaming.com/marvel-rivals-invites-orgs-to-apply-for-ignite-2027-partnership
-https://www.rockpapershotgun.com/nightdives-thief-remaster-will-make-the-most-infamous-thief-gold-level-a-little-less-maddening-by-just-kind-of-pointing-the-player-in-the-right-direction
-https://wccftech.com/activision-ai-npc-patent-could-teach-game-characters-to-trash-talk-using-players-voice-chats
 https://www.techradar.com/vehicle-tech/hybrid-electric-vehicles/tesla-drivers-hail-new-reality-mode-update-a-virtual-drone-style-view-of-your-car-that-looks-like-gta-6-in-real-life
 https://overclock3d.net/news/gpu-displays/it-didnt-work-nvidias-ssd-writing-hotfix-needs-another-hotfix
 https://www.ign.com/articles/gta-6-criminal-profile-system-self-defense-penalties
@@ -2498,3 +2492,9 @@ https://www.gematsu.com/2026/12/rideshare-stimulator-launches-february-9-2027
 https://www.dexerto.com/gta/gta-6-already-has-an-umamusume-horse-girl-mod-in-unofficial-pc-port-3437209
 https://www.tomshardware.com/desktops/gaming-pcs/stormcraft-pc-releases-its-latest-aether-range-of-gaming-pcs-with-a-floating-glass-panoramic-case-intel-and-amd-variants-available-with-nvidia-or-radeon-gpus
 https://www.techradar.com/ai-platforms-assistants/chatgpt/think-your-paper-shredder-keeps-your-personal-information-safe-gpt-6-3-astra-reconstructed-4-shredded-documents-from-a-pile-of-paper-fragments-in-just-20-minutes
+https://www.gamespot.com/articles/ea-is-changing-forever-as-it-combines-with-saudi-arabia-even-more-to-become-savvy-entertainment
+https://insider-gaming.com/electronic-arts-savvy-entertainment-saudi-pif
+https://www.gematsu.com/2026/12/palworld-palfarm-reveals-new-details-in-developer-interview
+https://www.dexerto.com/youtube/youtube-lets-you-use-classic-app-look-again-but-only-if-you-pay-3437222
+https://www.tomshardware.com/pc-components/gpus/nvidia-may-not-be-restarting-rtx-3070-ti-production-after-all-new-gpus-reportedly-use-2022-silicon-from-a-stalled-chip-order
+https://www.techradar.com/health-fitness/following-ringconns-lord-of-the-rings-collab-ultrahuman-joins-in-with-the-dune-part-3-edition-of-its-pro-smart-ring
