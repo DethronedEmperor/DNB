@@ -1,11 +1,3 @@
-https://www.techradar.com/seasonal-sales/black-friday-ipad-deals-save-big-on-ipad-air-ipad-pro-and-apples-new-ipad-mini-a20-pro
-https://www.ign.com/articles/animal-crossing-crocs-amazon-restock-black-friday-deal-2026
-https://insider-gaming.com/where-to-find-the-buckingham-windsor-drop-gta-6
-https://www.techpowerup.com/355094/intel-lands-an-unnamed-external-customer-for-its-18a-p-node
-https://www.pcgamer.com/games/grand-theft-auto/former-rockstar-environment-artist-breaks-silence-gta-6-is-generally-stunning-but-red-dead-2-might-have-had-better-rivers
-https://www.dexerto.com/entertainment/youtuber-accused-of-1-8m-jewellery-heist-reenacts-robbery-after-tattoo-led-to-arrest-3430472
-https://wccftech.com/microsoft-unveils-rdma-over-usb4-for-windows-11-combining-multiple-pcs-to-run-massive-ai-models-with-up-to-4x-lower-latency
-https://www.pcgamer.com/games/grand-theft-auto/gta-6-declasse-vamos-code
 https://www.dexerto.com/gta/gta-6-streamer-with-zero-viewers-left-in-tears-after-ibai-sent-thousands-of-people-to-his-broadcast-3430452
 https://www.techradar.com/pro/security/google-says-it-just-saw-the-first-fully-autonomous-cyberattack-and-says-a-significant-threshold-has-been-crossed-in-terms-of-cybersecurity
 https://www.pcgamer.com/gaming-industry/scott-lynch-author-of-the-lies-of-locke-lamora-has-1-493-hours-in-star-wars-rebellion-and-1-564-in-battletech-if-j-r-r-tolkien-had-had-a-steam-account-his-numbers-would-be-pretty-embarrassing-too
@@ -2498,3 +2490,11 @@ https://www.dexerto.com/gaming/half-life-3-speculation-reignites-as-valve-revive
 https://www.tomshardware.com/pc-components/ssds/electronics-whiz-stranded-by-proprietary-sony-ssd-built-their-own-open-source-replacement-drive-design-shared-on-github-sony-vaio-p-series-umpc-lives-again
 https://www.techpowerup.com/355806/asus-promises-next-generation-graphics-cards-for-ces-2027
 https://www.techradar.com/transport/hybrid-electric-vehicles/teslas-new-manual-battery-preconditioning-lets-you-squeeze-a-little-extra-range-out-of-your-battery-says-lead-engineer-though-it-definitely-wasnt-intended-for-it
+https://www.ign.com/articles/snaps-specs-ar-glasses-have-landed-heres-what-you-should-know
+https://www.pcgamer.com/hardware/storage/final-fantasy-7-revelation-demands-250-gb-of-ssd-space-as-a-minimum-requirement-causing-me-to-exclaim-in-this-economy
+https://www.rockpapershotgun.com/new-control-resonant-demo-lets-you-try-the-action-rpgs-most-sublimely-surreal-level-as-its-latest-update-adds-new-items-and-photo-mode
+https://www.eurogamer.net/the-duskbloods-switch-2-release-date-the-game-awards-2026
+https://www.dexerto.com/gaming/new-steam-game-challenges-players-to-find-one-golden-pixel-among-10-million-3436570
+https://www.tomshardware.com/video-games/pc-gaming/ukrainian-dev-builds-1-1-kyiv-air-defense-game-in-under-25-days-using-claude-code-dev-says-game-offers-an-illusion-of-control-to-cope-with-real-life-attacks-200-000-lines-of-code-would-have-taken-eight-years-to-write-manually
+https://www.techpowerup.com/355805/intel-arc-g3-powered-lenovo-legion-go-with-tmr-joysticks-leaked-ahead-of-launch
+https://www.techradar.com/gaming/spyro-a-realm-beyond-dev-explains-why-sparks-isnt-with-spyro-as-toys-for-bob-wanted-to-put-spyro-in-a-more-perilous-situation-by-himself-we-wanted-to-tell-this-story-of-spyro-having-to-figure-out-what-to-do-on-his-own
