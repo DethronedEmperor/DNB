@@ -1,11 +1,3 @@
-https://www.tomshardware.com/software/windows/17-year-old-windows-7-gets-unofficial-directx-12-and-vulkan-1-4-support-enthusiasts-bring-nvidia-rtx-50-amd-rx-9000-and-intel-arc-gpus-to-the-aging-os
-https://wccftech.com/oledtextfix-is-a-new-free-open-source-tool-that-promises-to-reduce-text-fringing-on-qd-oled-and-woled-monitors
-https://www.pcgamer.com/games/grand-theft-auto/gta-6-needed-a-dedicated-team-to-make-sure-all-its-different-body-types-could-share-animations-it-was-a-huge-team-effort
-https://wccftech.com/qualcomm-auto-chip-revenue-8b-run-rate-2027
-https://www.pcgamer.com/gaming-industry/unreal-engine-6-to-jettison-key-scripting-feature-earlier-than-planned-in-favor-of-ai-coding
-https://www.videogameschronicle.com/guide/gta-6-skunk-ape-questline-walkthrough-all-effigy-locations-and-choices
-https://www.videogameschronicle.com/guide/shoot-kirk-or-mr-mangrove-gta-6
-https://www.techradar.com/pro/polish-elite-troops-went-low-tech-to-evade-drones-and-special-techniques-that-cant-be-shared-to-launch-a-devastating-attack-on-us-forces-in-war-games
 https://www.tomshardware.com/pc-components/corsairs-tiny-xeneon-edge-pc-touchscreen-discounted-by-usd50-in-all-five-colors-14-5-inch-lcd-touchscreen-drops-to-usd199-99-comes-with-a-built-in-stand
 https://www.techradar.com/pro/no-starlink-no-problem-ukraines-strikes-on-kerch-bridge-made-possible-using-uav-repeaters-and-an-israeli-italian-satellite-comms-system-that-swaps-elon-musks-constellation-for-european-satellites
 https://www.ign.com/articles/rockstar-says-darts-were-cut-from-gta-6-because-it-didnt-have-unlimited-money-or-time-to-make-it-feel-proper
@@ -2498,3 +2490,11 @@ https://www.dexerto.com/gaming/witcher-4-director-explains-geralts-important-rol
 https://www.tomshardware.com/tech-industry/semiconductors/tsmcs-employee-only-shop-lists-five-chip-fab-and-hq-lego-sets-until-christmas-eve-resellers-already-ask-a-steep-premium-despite-no-profiteering-warnings-desirable-brick-building-kits-join-recent-additions-like-rice-cookers-sneakers-handbags-and-more
 https://www.techpowerup.com/355795/formula-v-line-launches-ice-jet-glow-aio-liquid-coolers-and-ice-nova-air-coolers
 https://www.techradar.com/pro/buddysim-esim-review
+https://www.ign.com/articles/avengers-doomsday-post-credits-scene-limited-to-infinity-vision-screenings-only
+https://www.pcgamer.com/games/sim/if-youre-having-trouble-navigating-thief-remastered-one-modder-already-has-a-great-qol-compass-mod
+https://www.rockpapershotgun.com/twin-peaks-is-finally-getting-an-official-videogame-with-the-david-lynch-estates-blessing-and-its-an-isometric-adventure-set-in-the-black-lodge
+https://www.eurogamer.net/bioshock-remake-game-awards-reveal-trailer
+https://www.dexerto.com/youtube/man-sentenced-to-10-years-in-prison-with-hard-labor-for-stealing-youtubers-iphone-3436514
+https://www.tomshardware.com/tech-industry/artificial-intelligence/deleted-github-bug-report-posts-suggest-baidu-trained-ai-models-on-6-144-banned-nvidia-b300-gpus-disguised-b30z-cluster-packs-3x-the-chips-deepseek-used-for-v3
+https://www.techpowerup.com/355794/palit-announces-its-first-mini-pc-powered-by-nvidia-rtx-spark
+https://www.techradar.com/entertainment/how-columbia-turned-cassian-andors-wardrobe-into-real-world-outdoor-gear-and-the-clever-tech-that-makes-it-possible
