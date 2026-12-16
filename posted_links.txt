@@ -1,11 +1,3 @@
-https://www.techpowerup.com/355093/microsoft-patent-filing-targets-easier-thumbstick-swaps
-https://www.pcgamer.com/games/horror/this-90s-inspired-horror-game-has-one-of-the-coolest-post-apocalyptic-worlds-ive-ever-seen
-https://www.eurogamer.net/gta-6-jason-steve-mcqueen-army-rangers
-https://www.tomshardware.com/pc-components/case-fans/maker-builds-mad-max-inspired-wall-of-100-noctua-pc-fans-stress-tests-usd2-355-open-source-openfan-xl-controller
-https://www.techradar.com/gaming/rockstar-says-gta-6s-mission-design-allowed-opportunities-we-have-never-had-before-to-inject-dialogue-into-the-open-world-experience-to-bind-it-together-with-the-story-being-told-this-is-the-most-seamless-experience-we-have-achieved-in-a-game
-https://insider-gaming.com/the-tigers-eye-map-fragment-fortnite-treasure-hunters-week-4
-https://www.tomshardware.com/laptops/lenovo-pro-9n-review
-https://wccftech.com/unreal-engine-5-9-preview-2-brings-browser-based-gaming-to-blueprint-only-projects-enables-ai-workflows-by-default-and-improves-rendering
 https://www.techradar.com/seasonal-sales/black-friday-ipad-deals-save-big-on-ipad-air-ipad-pro-and-apples-new-ipad-mini-a20-pro
 https://www.ign.com/articles/animal-crossing-crocs-amazon-restock-black-friday-deal-2026
 https://insider-gaming.com/where-to-find-the-buckingham-windsor-drop-gta-6
@@ -2498,3 +2490,11 @@ https://www.dexerto.com/entertainment/internets-most-cultured-dog-puts-humans-to
 https://www.tomshardware.com/tech-industry/robotics/tesla-cybercab-rider-held-hostage-by-a-cat-during-usd5-per-ride-miami-launch-elon-musk-promises-improvements-are-coming-after-two-minute-standoff
 https://www.techpowerup.com/355861/rtings-suspects-some-tv-makers-are-tricking-its-tests
 https://www.techradar.com/pro/legitimate-spoils-around-7-000-starlink-terminals-were-secretly-sent-to-help-iranian-protesters-only-for-irans-military-to-end-up-with-the-hardware
+https://www.ign.com/articles/scuf-valor-pro-gaming-controller-deal-december-2026
+https://www.pcgamer.com/games/the-witcher/ciris-new-actor-in-the-witcher-4-says-geralts-va-doug-cockle-was-really-down-to-earth-and-is-so-committed-to-the-games-and-the-fan-base
+https://www.rockpapershotgun.com/following-timberborn-and-whiskerwood-the-squirrels-are-getting-in-on-the-animal-city-building-craze-with-nutopia
+https://www.eurogamer.net/clutch-release-date-tga-forza-horizon-racing-game
+https://www.dexerto.com/gaming/half-life-3-speculation-reignites-as-valve-revives-book-on-the-making-of-half-life-2-3436592
+https://www.tomshardware.com/pc-components/ssds/electronics-whiz-stranded-by-proprietary-sony-ssd-built-their-own-open-source-replacement-drive-design-shared-on-github-sony-vaio-p-series-umpc-lives-again
+https://www.techpowerup.com/355806/asus-promises-next-generation-graphics-cards-for-ces-2027
+https://www.techradar.com/transport/hybrid-electric-vehicles/teslas-new-manual-battery-preconditioning-lets-you-squeeze-a-little-extra-range-out-of-your-battery-says-lead-engineer-though-it-definitely-wasnt-intended-for-it
