@@ -1,12 +1,3 @@
-https://wccftech.com/z-ai-debuts-glm-5-4-with-a-novel-looped-transformer-architecture-skipping-ai-benchmarks-entirely
-https://www.techradar.com/pro/toms-guide-said-the-tp-link-deco-be63-lets-you-cover-a-whole-home-with-wi-fi-7-for-a-lot-less-and-the-2-pack-is-usd279-99-at-amazon
-https://overclock3d.net/news/gpu-displays/samsung-has-built-the-worlds-first-1100hz-gaming-monitor
-https://www.ign.com/articles/anthropic-boss-dario-amodei-reportedly-had-a-dystopian-solution-for-simulating-a-fulfilling-life-for-people-who-lose-their-jobs-to-ai-video-games
-https://www.gamespot.com/articles/how-to-get-tommy-vercettis-shirt-and-bike-in-gta-6
-https://www.pcgamer.com/games/grand-theft-auto/gta-6-cut-or-pure-dealers-choice
-https://www.videogameschronicle.com/guide/gta-6-serial-killer-missing-persons-locations
-https://insider-gaming.com/gta-6-update-01-002-002-all-changes-download-size
-https://www.eurogamer.net/gta-6-car-theft-gamified
 https://www.kitguru.net/channel/generaltech/matthew-wilson/nvidia-reinstates-jensen-huang-as-ceo
 https://www.techradar.com/home/coffee-machines/this-smeg-coffee-machine-and-lavazza-milk-frother-can-make-a-beautiful-coffee-in-an-instant-i-use-them-every-day-and-i-cant-recommend-them-enough-especially-at-these-black-friday-prices
 https://www.ign.com/articles/avengers-doomsday-runtime-revealed-as-trailer-teased-for-today
@@ -2498,3 +2489,12 @@ https://www.gamespot.com/videos/dokev-2026-development-update-gameplay-trailer
 https://www.techpowerup.com/355873/micron-and-apple-expand-partnership-with-american-made-memory
 https://wccftech.com/amd-brings-fsr-4-1-2-to-unity-with-new-open-source-plugin-supporting-radeon-rx-6000-rx-7000-rx-9000-gpus-and-gaming-handhelds
 https://www.techradar.com/pro/security/nemesiis-attacks-hit-trend-micro-security-firm-admits-japanese-operation-was-affected-in-widespread-attack
+https://www.ign.com/articles/where-to-buy-pokemon-cards
+https://www.pcgamer.com/games/mmo/matthew-mercer-says-his-first-role-in-warframe-was-the-result-of-a-long-social-dance-between-himself-and-creative-director-rebecca-ford
+https://www.gematsu.com/2026/12/revamp-adds-ps5-switch-2-and-switch-versions
+https://www.dexerto.com/gta/gta-6-glitch-lets-players-register-a-tank-and-they-can-even-customize-it-3437273
+https://www.tomshardware.com/tech-industry/manufacturing/mexico-exports-feed-us-ai-data-center-boom-27-percent-of-the-companys-exports-are-now-electronics-including-servers-country-just-behind-taiwan-for-us-server-exports
+https://www.techpowerup.com/355874/umc-and-silicon-box-collaborate-to-advance-panel-level-packaging-solution
+https://wccftech.com/intel-core-ultra-5-4650kf-posts-17-higher-multi-core-score-in-geekbench-7-but-single-core-drops-30
+https://www.kitguru.net/gaming/matthew-wilson/ubisoft-reportedly-preparing-watch-dogs-legion-comeback
+https://www.techradar.com/pro/ais-next-chapter-depends-on-where-it-runs
