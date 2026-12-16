@@ -1,8 +1,3 @@
-https://www.pcgamer.com/games/grand-theft-auto/gta-6-endings-end-of-the-road-swim-for-it-no-surrender
-https://www.techradar.com/entertainment/american-football/watch-vikings-vs-49ers-free-nfl-week-11
-https://www.ign.com/articles/best-deals-for-november-22-2026
-https://www.videogameschronicle.com/guide/gta-6-boobie-time-walkthrough-how-to-complete-the-mission-and-rewards
-https://www.techradar.com/pro/security/while-attackers-use-ai-to-create-better-phishing-lures-todays-cybercrime-tools-do-much-more-experts-warn-themailer-ai-phishing-kit-runs-on-claude-and-chatgpt-and-constantly-evolves-until-it-gets-past-your-spam-filter
 https://www.pcgamer.com/hardware/graphics-cards/nvidia-released-a-hotfix-for-its-driver-hammering-your-ssd-but-it-doesnt-actually-work
 https://www.videogameschronicle.com/guide/gta-6-top-billing-walkthrough-how-to-complete-the-mission-and-rewards
 https://www.techradar.com/seasonal-sales/live/news/black-friday-sales-australia-live-2
@@ -2498,3 +2493,8 @@ https://www.dexerto.com/entertainment/youtube-sued-over-claims-creators-get-less
 https://www.tomshardware.com/software/microsoft-office/intrepid-developer-releases-version-of-microsoft-word-1-0-running-entirely-on-a-gpu-shader-late-1980s-word-processor-for-windows-runs-in-any-webgpu-capable-browser
 https://www.techpowerup.com/355791/sapphire-japan-hints-radeon-prices-may-keep-rising-advises-not-to-wait
 https://www.techradar.com/pro/former-pm-tony-blair-says-the-uk-needs-to-build-more-ai-data-centers-as-a-new-national-mission
+https://www.pcgamer.com/gaming-industry/anthony-gallegos-creative-director-of-subnautica-2-has-1-200-hours-in-rainbow-six-siege-because-i-work-on-subnautica-people-are-like-oh-that-dude-must-be-some-pacifist-or-something
+https://www.dexerto.com/gaming/gta-6-modder-gets-ps2-games-running-on-jasons-in-game-console-3436510
+https://www.tomshardware.com/tech-industry/cyber-security/ai-hacking-agents-burn-hours-playing-tetris-pong-and-frogger-traps-during-aws-cyberattacks-giving-defenders-time-to-respond-fake-admin-keys-slow-attacks-2-5x-and-cut-success-by-21-percent
+https://www.techpowerup.com/355787/esgaming-introduces-enkido-neo-high-airflow-atx-pc-case
+https://www.techradar.com/pro/the-deadline-for-the-eu-ai-act-has-been-extended-thats-no-excuse-to-pause-compliance
