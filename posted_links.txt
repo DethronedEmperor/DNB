@@ -1,11 +1,3 @@
-https://www.tomshardware.com/tech-industry/policy/tsmc-reportedly-pauses-shipments-to-chinese-designers-after-u-s-export-rules-flag-decade-old-16nm-and-14nm-nodes-new-bis-controls-threaten-smartphone-tv-and-automotive-chips
-https://www.pcgamer.com/games/grand-theft-auto/gta-6-riata-locations
-https://www.tomshardware.com/tech-industry/drones/ukraine-revives-its-grounded-fleet-of-500-us-made-puma-drones-with-homegrown-anti-jamming-tech-anti-jamming-upgrade-triples-range-to-31-miles
-https://www.ign.com/articles/best-early-black-friday-gaming-deals-2026
-https://wccftech.com/alienware-4k-oled-monitor-gets-a-flat-300-discount-now-down-to-just-599
-https://www.techradar.com/phones/iphone/black-friday-iphone-deals-record-low-iphone-air-discounts-plus-big-savings-on-iphone-18-pro-iphone-duo-and-more
-https://www.videogameschronicle.com/guide/should-you-shoot-halifax-in-gta-6-kill-or-spare-him-in-dubious-provenance
-https://www.dexerto.com/gaming/activision-patent-would-let-npcs-learn-to-trash-talk-from-players-voice-chat-3430416
 https://www.tomshardware.com/video-games/kfc-offers-disc-shaped-fried-chicken-to-sad-disc-less-gta-vi-fans-kfc-spains-the-replacement-disc-campaign-delivers-where-rockstar-disappoints-after-selling-usd3-79-billion-of-gta-vi-without-a-physical-disc
 https://www.techradar.com/entertainment/football/liverpool-vs-man-utd-premier-league-2026-27
 https://www.videogameschronicle.com/guide/gta-6-dubious-provenance-walkthrough-should-you-trust-halifax
@@ -2498,3 +2490,11 @@ https://www.dexerto.com/roblox/ragdoll-restaurant-codes-3436685
 https://www.tomshardware.com/3d-printing/save-usd100-on-bambu-labs-award-winning-p2s-3d-printer-and-ams-2-pro-multicolor-combo-at-best-buy-now-just-usd649
 https://www.techpowerup.com/355813/microsoft-rebuilds-the-xbox-pc-app-in-rust-cuts-startup-time-to-1-7-seconds
 https://www.techradar.com/computing/websites-apps/quordle-today-answers-clues-16-december-2026
+https://www.ign.com/articles/path-of-exile-2-players-are-realizing-theyll-have-to-play-a-long-campaign-over-and-over
+https://www.pcgamer.com/games/third-person-shooter/pragmatas-early-builds-were-so-rough-that-capcoms-qa-team-asked-for-that-development-time-back-because-it-had-been-wasted
+https://www.rockpapershotgun.com/im-enjoying-my-time-as-a-darktide-sister-novitiate-whose-kit-is-ideal-for-smiting-heretics-and-blinding-teammates
+https://www.eurogamer.net/tomb-raider-legacy-of-atlantis-tga-trailer
+https://www.dexerto.com/food/leaked-mcdonalds-dreamers-menu-reveals-return-of-chicken-legend-rolo-milkshake-more-discontinued-items-3436643
+https://www.tomshardware.com/pc-components/gpus/open-source-project-splits-one-geforce-rtx-3090-between-four-virtual-machines-without-nvidias-vgpu-license-developers-tests-show-near-passthrough-cuda-speed-but-a-third-less-opengl-performance
+https://www.techpowerup.com/355812/nvidia-and-amd-graphics-cards-can-now-share-vram-through-an-open-source-tool
+https://www.techradar.com/gaming/nyt-connections-today-answers-hints-16-december-2026
