@@ -1,4 +1,3 @@
-https://www.techpowerup.com/355165/imp-tech-launches-mini-arcade-elite-cabinet-for-switch-and-switch-2
 https://wccftech.com/amd-jack-huynh-breaks-gpu-world-record-by-pushing-radeon-rx-9060-xt-to-a-whopping-4-837-ghz
 https://www.kitguru.net/gaming/matthew-wilson/amd-cuts-ryzen-cpu-prices-for-black-friday
 https://www.ign.com/articles/scott-pilgrim-and-ramona-flowers-join-fortnite-this-week
@@ -2498,3 +2497,4 @@ https://www.gematsu.com/2026/12/everholm-coming-to-ps5-xbox-series-and-switch-on
 https://www.techpowerup.com/355907/retail-ddr5-keeps-climbing-despite-sharp-drop-in-server-memory-prices
 https://wccftech.com/windows-7-boots-on-32-year-old-intel-dx4-100mhz-cpu-256mb-ram
 https://www.techradar.com/pro/security/hackers-hide-malware-in-hugging-face-ai-models-to-gain-remote-access-to-victims-computers-experts-warn-users-to-check-every-pickle-file-you-download-from-a-third-party-before-loading-it
+https://www.techradar.com/pro/wikipedia-owner-says-ai-caused-its-hardware-bills-to-triple-in-a-year-wikimedia-now-says-its-spending-millions-on-hardware-purchases-alone
