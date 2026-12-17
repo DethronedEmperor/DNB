@@ -1,10 +1,3 @@
-https://www.techpowerup.com/355160/rockstar-squashes-leonida-the-biggest-gta-6-pc-recompilation-effort
-https://wccftech.com/nvidia-under-returning-ceo-jensen-huang-faces-tighter-gpu-sales-restrictions-curtailed-leasing-shipment-investigations-and-lawsuits-says-analyst-ming-chi-kuo
-https://www.techradar.com/home/robot-vacuums/best-robot-vacuums
-https://www.gamespot.com/articles/lego-first-marvel-rivals-set-is-a-495-piece-tribute-to-the-games-most-adorable-terror
-https://insider-gaming.com/gta-6-arcade-game
-https://www.rockpapershotgun.com/hooded-horses-latest-tactics-rpg-is-a-sequel-to-symphony-of-war-one-of-2022s-undersung-favourites
-https://www.gematsu.com/2026/11/neowiz-signs-publishing-partnership-with-winterkeep-interactive-for-fantasy-4x-strategy-game
 https://www.dexerto.com/legend-of-zelda/police-mock-criminal-with-ocarina-of-crime-zelda-arrest-video-3430970
 https://www.tomshardware.com/tech-industry/big-tech/jensen-huang-confessed-to-more-affairs-before-the-board-reinstated-him-as-nvidia-ceo-report-claims-contrite-chief-disclosed-at-least-two-additional-affairs-beyond-megaspeed-exec-and-nvidias-vp-of-health-care
 https://wccftech.com/review/beyerdynamic-mmx100-wireless-review
@@ -2498,3 +2491,10 @@ https://www.techpowerup.com/355882/intel-releases-arc-gpu-graphics-drivers-101-9
 https://wccftech.com/consumer-memory-nand-ssd-spot-prices-fall-returning-to-levels-seen-a-year-ago
 https://www.techradar.com/computing/laptops/lenovo-legion-7n-leaked-first-gaming-laptop-powered-by-nvidia-rtx-spark-could-be-another-nail-in-the-coffin-for-discrete-gpus
 https://overclock3d.net/news/software/squadron-42-receives-updated-pc-system-requirements-on-steam
+https://www.ign.com/articles/stage-fright-from-the-overcooked-team-is-my-new-favorite-2-player-mandatory-co-op-game-ign-preview
+https://www.gamespot.com/articles/china-gta-6-ban-expands-after-taiwan-flag-controversy
+https://insider-gaming.com/furia-pgl-singapore-major-storylines
+https://www.dexerto.com/entertainment/hacker-spells-i-see-you-with-christmas-lights-after-flaw-exposes-399000-home-addresses-3437694
+https://www.tomshardware.com/pc-components/ssds/grab-a-2tb-ssd-from-msi-for-14-cents-per-gb-right-now-saving-usd160-a-budget-friendly-upgrade-for-your-gaming-pc-is-the-cheapest-gen-5-drive-on-sale-right-now-down-to-usd279-99
+https://www.techpowerup.com/355879/amd-software-adrenalin-26-12-1-whql-drivers-released
+https://www.techradar.com/pro/one-of-the-most-powerful-workstation-gpus-in-the-universe-just-got-cheaper-save-usd700-on-nvidias-rtx-pro-6000-blackwell-max-q-edition
