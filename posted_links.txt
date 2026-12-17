@@ -1,6 +1,3 @@
-https://www.techpowerup.com/355147/experimental-xnu-linux-project-boots-macos-27-desktop-on-linux
-https://www.techradar.com/pro/timekettle-livetalk-black-friday-deal-save-20-percent-on-the-closest-thing-yet-to-a-real-life-babel-fish
-https://www.ign.com/articles/gta-6-players-are-convinced-rockstar-painted-a-fake-tunnel-just-to-trick-them-into-a-looney-tunes-style-crash
 https://www.gamespot.com/articles/can-you-romance-vicki-in-gta-6
 https://www.pcgamer.com/games/grand-theft-auto/sony-gta-6-set-record-for-highest-number-of-concurrent-players-for-any-game-on-playstation-ever
 https://insider-gaming.com/jasons-house-gta-6-what-happens-return
@@ -2498,3 +2495,6 @@ https://www.eurogamer.net/vampire-survivors-final-update-expansion-details
 https://www.dexerto.com/entertainment/amazon-launches-gift-cards-featuring-custom-ai-generated-arnold-schwarzenegger-videos-3437555
 https://wccftech.com/riot-vp-hasan-colakoglu-3-4-games-mmo-furiously
 https://overclock3d.net/news/cpu_mainboard/amd-promises-more-gaming-and-more-devices-at-ces-2027
+https://www.dexerto.com/madden/how-to-compete-in-road-to-madden-bowl-playstation-tournaments-3437589
+https://wccftech.com/unreal-engine-5-persona-4-revival-pc-system-requirements-rtx-3070-ti
+https://www.techradar.com/pro/ai-doesnt-make-accessibility-expertise-less-important-it-changes-how-expertise-scales
