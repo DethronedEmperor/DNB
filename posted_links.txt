@@ -1,12 +1,3 @@
-https://www.techradar.com/pro/the-process-gap-holding-back-enterprise-ai
-https://www.dexerto.com/roblox/stack-a-butter-squishy-codes-3431154
-https://www.tomshardware.com/live/news/black-friday-2026-monitors
-https://www.techpowerup.com/355192/cuts-to-chinese-csp-demand-expecting-to-slow-memory-industry-revenue-growth-in-2027
-https://www.techradar.com/computing/desktop-pcs/black-friday-pc-deals-save-on-acer-dell-hp-and-more-including-gaming-pcs-with-nvidia-5060ti-and-5070-gpu-options
-https://www.videogameschronicle.com/news/capcoms-online-dinosaur-shooter-exoprimal-is-officially-shutting-down-next-year
-https://www.eurogamer.net/exo-primal-shutting-down-2027
-https://www.dexerto.com/roblox/defeat-ragdolls-for-powers-codes-3431098
-https://wccftech.com/nvidia-quietly-releases-open-weights-for-nemotron-labs-image-30b-a3b
 https://www.videogameschronicle.com/guide/gta-6-caught-slipping-walkthrough
 https://www.kitguru.net/gaming/mustafa-mahmoud/cdpr-compares-the-jump-between-the-witcher-3-and-4-to-gta-vi
 https://www.techradar.com/pro/why-a-platform-based-approach-matters-for-production-readiness
@@ -2498,3 +2489,12 @@ https://www.tomshardware.com/networking/routers/tp-link-systems-changes-name-to-
 https://www.techpowerup.com/355280/linux-mint-27-goes-wayland-overhauls-system-apps-and-officially-fixes-hibernation
 https://wccftech.com/gpt-6-3-astra-bitlocker-bios-reset
 https://www.techradar.com/pro/security/booking-com-says-third-party-data-breach-could-have-led-to-some-customer-details-being-breached-including-id-details
+https://www.ign.com/articles/judas-director-ken-levine-on-ai-in-game-development-it-has-no-fcking-idea-what-fun-is
+https://www.gamespot.com/articles/all-main-story-deaths-in-gta-6
+https://insider-gaming.com/fortnite-palworld-canceled-indefinitely
+https://www.rockpapershotgun.com/hooded-horse-release-new-trailer-for-long-awaited-space-rts-falling-frontier-with-the-devs-now-working-on-a-demo-after-a-very-productive-2026
+https://www.dexerto.com/entertainment/startup-stuffs-two-rtx-4090s-into-a-water-heater-to-run-ai-and-heat-your-shower-3438054
+https://www.tomshardware.com/pc-components/cpus/amds-22-core-medusa-point-apu-surfaces-with-radeon-960m-graphics-zen-6-engineering-sample-beats-last-gen-ryzen-ai-400-by-30-percent-in-published-multi-core-geekbench-result
+https://www.techpowerup.com/355939/powercolor-unveils-red-devil-the-devil-relics-radeon-rx-9070-xt-edition
+https://www.techradar.com/gaming/it-doesnt-seem-likely-the-ps6-will-launch-in-2027-sony-ceo-says-the-ps5-is-doing-very-well-and-is-the-priority-but-we-have-to-watch-closely-what-prices-we-charge-customers-and-how-the-market-responds
+https://overclock3d.net/news/software/ace-combat-8-wings-of-theve-now-had-a-pc-demo
