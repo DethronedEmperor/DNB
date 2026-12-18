@@ -1,10 +1,3 @@
-https://www.gamespot.com/articles/all-race-challenges-racetrack-locations-in-gta-6
-https://www.pcgamer.com/games/an-among-us-player-and-his-mom-helped-rescue-a-kidnapped-girl-whod-been-missing-for-more-than-a-year
-https://www.videogameschronicle.com/news/gta-6-chapter-5-mission-list-every-mission-in-order-point-of-no-return
-https://www.tomshardware.com/tech-industry/artificial-intelligence/frontier-ai-employees-alarmed-that-unseen-open-ai-and-anthropic-models-are-too-powerful-to-release-report-claims-worry-spreads-that-executives-are-out-of-touch-with-severity-of-risks-will-choose-profit-over-safety
-https://wccftech.com/review/clevetura-s-review
-https://www.techradar.com/pro/no-recruiting-team-can-talk-to-thousands-of-people-but-study-finds-90-percent-of-recruiters-admit-they-turned-away-real-candidates-they-thought-were-ai
-https://www.ign.com/articles/playstation-secures-marketing-agreement-for-the-witcher-4
 https://www.gamespot.com/articles/gta-6-ghost-ship-haunted-lighthouse
 https://www.pcgamer.com/games/fps/marathons-new-runner-shell-is-a-jet-propelled-robot-samurai-who-wants-to-hurt-you
 https://www.videogameschronicle.com/guide/gta-6-chapter-5-mission-list-every-mission-in-order-point-of-no-return
@@ -2498,3 +2491,10 @@ https://www.techradar.com/pro/why-warmer-water-could-improve-cooling-efficiency-
 https://www.gamespot.com/articles/onimusha-way-of-the-sword-director-is-already-thinking-about-what-comes-next
 https://wccftech.com/uc-berkeley-freetoken-753b-single-gpu
 https://www.techradar.com/pro/readiness-will-be-determined-by-more-than-technical-capability-new-report-warns-businesses-are-ploughing-forward-with-ai-deployment-whether-theyre-ready-or-not
+https://www.pcgamer.com/gaming-industry/rand-miller-creator-of-myst-is-retiring-from-cyan-worlds
+https://www.videogameschronicle.com/guide/gta-6-fastest-car-truffade-thrax-vehicle-location
+https://www.rockpapershotgun.com/denshattacks-biggest-update-in-months-adds-rhythm-showdown-mode-a-musical-note-matcher-based-on-the-campaigns-guitar-hero-tribute-level
+https://www.dexerto.com/gta/gta-5-michael-actor-says-gta-6s-story-is-much-better-than-his-game-3437948
+https://www.tomshardware.com/tech-industry/artificial-intelligence/voyage-ais-open-source-compressor-uses-a-small-llm-to-shrink-1gb-of-ai-agent-logs-to-about-69mb-in-minutes-on-one-nvidia-h100-gzip-leaves-about-233mb-but-finishes-in-seconds
+https://wccftech.com/nvidia-releases-rtx-mega-geometry-forest-demo-with-60-million-animated-plants-running-at-over-60-fps-on-an-rtx-4090-with-just-6-gb-of-vram
+https://www.techradar.com/audio/audio-streaming/new-study-proves-that-ai-models-are-still-terrible-at-identifying-just-about-anything-to-do-with-music-and-some-of-the-results-are-hilarious
