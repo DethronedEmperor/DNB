@@ -1,9 +1,3 @@
-https://www.videogameschronicle.com/guide/gta-6-caught-slipping-walkthrough
-https://www.kitguru.net/gaming/mustafa-mahmoud/cdpr-compares-the-jump-between-the-witcher-3-and-4-to-gta-vi
-https://www.techradar.com/pro/why-a-platform-based-approach-matters-for-production-readiness
-https://www.eurogamer.net/showa-american-story-delay-2027
-https://www.gematsu.com/2026/11/romancing-saga-3-destinies-united-details-more-traveling-companions-business-minigames-zwei-tournament-and-battle-elements
-https://www.tomshardware.com/pc-components/cpus/new-cpu-benchmark-tool-promises-40-years-of-compatibility-with-support-as-far-back-as-i386-windows-95-crystalmark-cpuix-tested-on-nec-pc-98-21bs-pentium-100-and-more
 https://www.techradar.com/audio/wireless-headphones/apple-could-release-a-new-look-for-airpods-max-2-and-homepod-mini-2-very-soon-and-itll-be-a-retro-throwback-for-older-iphone-and-ipod-fans
 https://www.videogameschronicle.com/news/mario-kart-world-gets-a-new-free-update-adding-eight-new-tracks-and-other-features
 https://www.dexerto.com/youtube/ethan-klein-adresses-affair-the-end-of-h3-podcast-and-return-to-youtube-3431166
@@ -2498,3 +2492,9 @@ https://www.tomshardware.com/pc-components/cpus/amds-22-core-medusa-point-apu-su
 https://www.techpowerup.com/355939/powercolor-unveils-red-devil-the-devil-relics-radeon-rx-9070-xt-edition
 https://www.techradar.com/gaming/it-doesnt-seem-likely-the-ps6-will-launch-in-2027-sony-ceo-says-the-ps5-is-doing-very-well-and-is-the-priority-but-we-have-to-watch-closely-what-prices-we-charge-customers-and-how-the-market-responds
 https://overclock3d.net/news/software/ace-combat-8-wings-of-theve-now-had-a-pc-demo
+https://www.ign.com/articles/nintendo-announces-legend-of-zelda-movie-direct-with-a-first-look-at-the-live-action-hyrule
+https://www.gamespot.com/articles/007-first-light-studio-embraces-ai-for-workflows-but-stresses-importance-of-humanity-in-making-games
+https://www.eurogamer.net/paradox-interactive-ai-mandate-amidst-fan-backlash
+https://www.dexerto.com/tv-movies/how-avengers-doomsday-uses-comic-book-concept-to-set-up-secret-wars-3438050
+https://www.tomshardware.com/pc-components/gpus/nvidias-rtx-3070-ti-is-officially-back-from-the-dead-in-a-limited-run-and-it-costs-more-than-the-rtx-5060
+https://www.techradar.com/ai-platforms-assistants/chatgpt/chatgpt-just-got-a-new-voice-model-that-can-see-listen-and-speak-all-at-the-same-time-on-ios-and-android
