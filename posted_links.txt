@@ -1,6 +1,3 @@
-https://www.gamespot.com/articles/wow-forevers-best-buffs-now-work-as-intended
-https://www.pcgamer.com/gaming-industry/studio-founded-by-former-apex-legends-leaders-is-closing-without-releasing-a-game
-https://insider-gaming.com/the-witcher-4-takes-up-nearly-half-of-cd-projekt-reds-development
 https://www.tomshardware.com/pc-components/air-cooling/legendary-cooler-master-hyper-212-halo-cpu-air-cooler-drops-to-an-all-time-low-of-usd15-keep-your-amd-or-intel-processor-running-cool-on-the-cheap
 https://www.techradar.com/seasonal-sales/black-friday-2026-laptop-deals-nov-24
 https://www.ign.com/articles/marvel-shows-off-first-look-at-kelsey-grammers-beast-in-avengers-doomsday-and-fans-are-divided
@@ -2498,3 +2495,6 @@ https://www.ign.com/articles/attack-on-titan-live-action-movie-in-the-works-for-
 https://www.gematsu.com/2026/12/ace-combat-8-wings-of-theve-demo-now-available
 https://www.techpowerup.com/355919/amds-22-core-zen-6-medusa-point-apu-shows-up-in-geekbench
 https://www.ign.com/articles/roblox-giftsplosion-returns-with-free-avatar-items-until-the-end-of-december
+https://www.ign.com/articles/rockstar-teams-up-with-sideshow-for-gta-6-collectibles-rsvp-list-now-open
+https://www.techpowerup.com/355920/modder-gets-nvidia-frame-warp-running-alongside-6x-multi-frame-generation
+https://www.techradar.com/pro/nvidia-will-halt-gpu-sales-to-some-regional-cloud-providers-as-jensen-huang-says-chipmaker-will-instead-provide-integrated-computer-systems
