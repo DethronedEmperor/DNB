@@ -1,7 +1,3 @@
-https://www.ign.com/articles/blade-runner-2099-showrunner-explains-the-references-to-philip-k-dicks-novel-do-androids-dream-of-electric-sheep
-https://www.gamespot.com/articles/gta-6s-mandy-actor-reacts-to-the-online-weirdos
-https://www.videogameschronicle.com/news/yooka-laylee-and-the-impossible-lair-is-getting-a-switch-2-definitive-edition
-https://insider-gaming.com/pegassi-mojito-tempesta-gta-6
 https://www.rockpapershotgun.com/nvidia-release-new-graphics-card-driver-hopefully-finally-fixing-that-ssd-hammering-unnecessary-write-bug-the-previous-hotfix-couldnt-seem-to-sort
 https://www.gematsu.com/2026/11/rayman-legends-retold-story-trailer
 https://www.tomshardware.com/desktops/gaming-pcs/the-best-prebuilt-gaming-pcs-weve-seen-on-sale-so-far-the-four-best-rtx-5090-5070-and-5060-gaming-pcs
@@ -2498,3 +2494,7 @@ https://www.techradar.com/tech/the-annas-archive-shadow-library-shutdown-shows-i
 https://www.ign.com/articles/every-avengers-doomsday-character-ranked-by-usefulness
 https://www.eurogamer.net/bioshock-remake-1-million-wishlists
 https://www.dexerto.com/gaming/gta-6-speedrunner-becomes-first-to-beat-the-game-in-under-24-hours-3438206
+https://www.ign.com/articles/avengers-doomsday-spider-man-theory
+https://www.rockpapershotgun.com/valve-say-no-to-devs-wanting-to-set-up-their-own-steam-next-fest-style-events-citing-their-ongoing-backlog-problem-they-wont-say-is-probably-due-to-ai-still
+https://www.dexerto.com/twitch/asmongold-joins-smash-bros-style-streamer-game-and-sends-rivals-to-his-bathroom-3438208
+https://www.tomshardware.com/raspberry-pi/raspberry-pi-confirms-it-will-close-its-flagship-store-in-cambridge-firm-gives-no-reason-for-dec-31-shutdown-hasnt-ruled-out-future-pop-up-stores
