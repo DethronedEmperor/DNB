@@ -1,6 +1,3 @@
-https://www.eurogamer.net/hollow-knight-silksong-dlc-livestream-sea-of-sorrows-update
-https://www.gematsu.com/2026/11/daisenryaku-ssb2-now-available-in-the-west
-https://www.tomshardware.com/desktops/gaming-pcs/best-gaming-pc-deals-prebuilts-2026
 https://wccftech.com/your-chrome-extensions-could-be-silently-wearing-out-your-ssd-adobe-acrobat-extension-implicated-in-over-300gb-of-write-activity-in-just-three-days
 https://www.kitguru.net/gaming/matthew-wilson/blizzard-is-making-parts-of-diablo-4s-nostalgia-fuelled-hells-legacy-season-permanent
 https://www.techradar.com/computing/virtual-reality-augmented-reality/pervert-glasses-named-word-of-the-year-in-fresh-blow-to-meta-as-dutch-regulator-urges-citizens-to-skip-ai-powered-smart-glasses
@@ -2498,3 +2495,6 @@ https://www.pcgamer.com/games/vampire-survivors-dev-surprise-launches-a-party-ga
 https://www.tomshardware.com/pc-components/gpus/free-open-source-tool-revives-nvidia-gaming-laptops-stuck-at-210-mhz-with-impossible-752w-power-readings-workaround-needs-no-gpu-flashing-one-owners-game-went-from-15-27-fps-to-69-115-fps
 https://www.eurogamer.net/like-a-dragon-rgg-yokoyama-female-fans
 https://www.tomshardware.com/peripherals/wearable-tech/scientists-build-edible-noodle-battery-to-power-implanted-devices-digestible-energy-source-stores-enough-power-to-run-pacemakers-nerve-stimulators-daily
+https://www.gamespot.com/articles/new-halo-movie-and-warcraft-tv-series-announced-by-skydance
+https://www.rockpapershotgun.com/marathons-bold-design-and-lore-outshines-even-bungies-legendary-gunplay
+https://www.tomshardware.com/video-games/pc-gaming/open-source-tool-brings-multi-threaded-physx-effects-to-amd-and-intel-gaming-pcs-boosts-metro-last-light-to-245-fps-and-beats-gpu-acceleration
