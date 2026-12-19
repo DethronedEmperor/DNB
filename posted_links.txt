@@ -1,6 +1,3 @@
-https://wccftech.com/china-japan-and-south-korea-prioritize-high-end-ai-infrastructure
-https://www.techradar.com/computing/gpu/rumor-suggests-nvidia-will-cut-gpu-supply-by-20-percent-to-30-percent-over-the-next-few-months-so-if-you-dont-buy-soon-prices-could-get-even-scarier
-https://www.ign.com/articles/chocolate-bars-are-just-5-cents-for-the-release-of-the-hershey-movie
 https://www.gamespot.com/articles/is-gta-6-too-easy-rockstar-weighs-in
 https://www.pcgamer.com/games/grand-theft-auto/someone-counted-all-5-588-buildings-in-gta-6-and-it-turns-out-you-can-go-inside-28-percent-of-them
 https://www.videogameschronicle.com/review/retrotink-6x-ce-review-an-excellent-entry-level-device-for-those-serious-about-playing-retro-consoles-on-modern-tvs
@@ -2498,3 +2495,6 @@ https://www.eurogamer.net/halo-movie-warcraft-tv-series-skydance-xbox
 https://www.dexerto.com/entertainment/free-browser-extension-completely-removes-ai-summaries-from-google-and-bing-search-results-3438182
 https://www.tomshardware.com/gift-guides-seasonal-sales/give-yourself-the-gift-of-an-ad-free-toms-hardware-this-holiday-season-unlock-access-to-bench-deeper-stories-and-much-more-with-a-premium-subscription
 https://www.techradar.com/entertainment/nfl-week-15-preview-5-must-watch-games-you-cant-miss-this-weekend
+https://www.dexerto.com/gaming/teamspeak-faces-backlash-over-plans-to-axe-free-community-server-licenses-3438170
+https://www.tomshardware.com/desktops/mini-pcs/upgrade-to-a-mini-pc-and-save-on-space-and-power-choose-from-acemagic-beelink-geekom-gmktec-and-minisforum
+https://wccftech.com/super-mario-galaxy-2-gets-a-native-pc-port-with-path-tracing-nvidia-dlss-ray-reconstruction-hdr-and-uncapped-fps
