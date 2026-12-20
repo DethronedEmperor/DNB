@@ -1,4 +1,3 @@
-https://www.techpowerup.com/355196/nvidia-cuts-rtx-50-series-supply-as-rtx-60-series-faces-possible-delay-per-reports
 https://www.kitguru.net/peripherals/mouse/joao-silva/zowie-brings-8000hz-wireless-and-a-display-equipped-receiver-to-its-esports-mouse-lineup
 https://www.techradar.com/pro/no-starlink-no-problem-part-deux-ukrainian-student-invents-autopilot-system-for-uav-that-works-without-gps-receives-the-future-of-ukraine-presidential-award
 https://www.ign.com/articles/best-deals-for-november-25-2026
@@ -2498,3 +2497,4 @@ https://www.techpowerup.com/355976/sk-hynix-says-its-contract-prices-havent-been
 https://www.dexerto.com/sports/bucks-lose-two-first-round-picks-and-face-64-million-cap-hit-over-gary-trent-jr-deal-3438250
 https://www.dexerto.com/uncategorized/bucks-lose-two-first-round-picks-and-face-64-million-cap-hit-over-gary-trent-jr-deal-3438250
 https://www.techpowerup.com/355976/sk-hynix-claims-its-contract-prices-unaffected-by-falling-spot-prices
+https://www.techpowerup.com/355975/nintendo-developing-lossless-compression-for-game-data-using-neural-networks
