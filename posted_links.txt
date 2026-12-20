@@ -1,5 +1,3 @@
-https://www.gamespot.com/articles/fastest-land-air-and-sea-vehicles-in-gta-6-and-how-to-get-them
-https://www.pcgamer.com/software/ai/deceased-bbc-football-commentator-resurrected-with-ai-for-ea-sports-fc-the-family-says-its-a-touching-tribute-but-some-fans-call-it-gross-and-bleak
 https://www.techradar.com/pro/dell-slashes-usd900-off-the-alienware-16-aurora-bringing-this-16-inch-rtx-5050-creator-laptop-down-to-usd1-100-for-black-friday
 https://www.ign.com/articles/gta-6-doesnt-let-you-replay-missions-and-rockstar-says-theres-a-good-reason-for-that
 https://www.gamespot.com/articles/gta-6-paranormal-mysteries-ghosts-occult
@@ -2498,3 +2496,5 @@ https://www.pcgamer.com/games/roguelike/megabonks-secretive-creator-revealed-to-
 https://www.eurogamer.net/queens-domain-500000-copies-sold
 https://www.tomshardware.com/tech-industry/robotics/students-make-a-robotic-arm-control-a-mouse-to-play-an-aim-trainer-open-source-so-101-hits-100-percent-accuracy-and-beats-its-creators-without-ai
 https://www.techradar.com/phones/iphone/goodbye-iphone-6s-plus-classic-apple-smartphone-officially-branded-obsolete-but-the-iphone-6s-lives-on-after-11-year-run
+https://www.tomshardware.com/tech-industry/artificial-intelligence/amd-runs-deepseeks-massive-763-billion-parameter-flash-ai-model-on-a-single-192gb-ryzen-chip-by-keeping-a-135gb-lookup-table-on-the-ssd-hits-up-to-32-tokens-per-second-with-a-drafter
+https://www.kitguru.net/components/cooling/joao-silva/esgaming-unveils-torrent-pro-aio-cooler-series
