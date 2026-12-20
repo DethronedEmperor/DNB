@@ -1,6 +1,3 @@
-https://www.techradar.com/pro/dell-slashes-usd900-off-the-alienware-16-aurora-bringing-this-16-inch-rtx-5050-creator-laptop-down-to-usd1-100-for-black-friday
-https://www.ign.com/articles/gta-6-doesnt-let-you-replay-missions-and-rockstar-says-theres-a-good-reason-for-that
-https://www.gamespot.com/articles/gta-6-paranormal-mysteries-ghosts-occult
 https://www.videogameschronicle.com/news/no-one-gets-left-behind-cdpr-says-the-witcher-4-will-launch-on-xbox-day-one-despite-sony-agreement
 https://www.tomshardware.com/speakers/save-up-to-36-percent-on-a-some-of-the-best-pc-speakers-weve-reviewed-deals-starting-at-just-usd26-from-audioengine-creative-edifier-and-more
 https://www.techradar.com/pro/lenovos-legion-tower-5i-with-an-rtx-5070-ti-drops-to-usd2-230-a-high-end-gaming-pc-for-usd1-400-less-than-its-estimated-value
@@ -2498,3 +2495,6 @@ https://www.tomshardware.com/tech-industry/robotics/students-make-a-robotic-arm-
 https://www.techradar.com/phones/iphone/goodbye-iphone-6s-plus-classic-apple-smartphone-officially-branded-obsolete-but-the-iphone-6s-lives-on-after-11-year-run
 https://www.tomshardware.com/tech-industry/artificial-intelligence/amd-runs-deepseeks-massive-763-billion-parameter-flash-ai-model-on-a-single-192gb-ryzen-chip-by-keeping-a-135gb-lookup-table-on-the-ssd-hits-up-to-32-tokens-per-second-with-a-drafter
 https://www.kitguru.net/components/cooling/joao-silva/esgaming-unveils-torrent-pro-aio-cooler-series
+https://www.tomshardware.com/pc-components/gpus/msis-doctor-doom-rtx-5070-hits-the-u-s-at-usd939-99-just-usd10-more-than-the-standard-ventus-2x-oc-with-a-12-cm-doom-figure-included
+https://www.kitguru.net/peripherals/keyboards/joao-silva/8bitdo-unveils-gamecube-inspired-retro-68he-keyboard
+https://www.techradar.com/gaming/gaming-accessories/8bitdo-ultimate-3e-review
