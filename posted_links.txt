@@ -1,7 +1,3 @@
-https://www.tomshardware.com/live/news/black-friday-2026-day-two
-https://wccftech.com/old-crypto-mining-rigs-pcie-x1-risers-local-ai-inference-quadro-rtx-4000
-https://wccftech.com/apple-2026-macbook-pro-14-m6-amazon-deal
-https://www.guru3d.com/story/asus-prime-360-mm-lcd-aio-coolers-add-shorttube-and-standard-versions
 https://www.guru3d.com/story/asus-rog-xg-station-3-brings-thunderbolt-5-egpu-dock-to-europe-at
 https://www.guru3d.com/story/asus-adds-an-850-w-white-atx-31-psu-to-its-tuf-gaming-gold-evo-line
 https://www.guru3d.com/story/thermal-grizzly-delidheatmate-adds-an-ovenheating-fixture-for-cpu-delidding
@@ -2498,3 +2494,7 @@ https://www.techradar.com/gaming/the-division-2-echoes-of-central-park-composer-
 https://www.eurogamer.net/sony-playstation-us-tariff-refunds-case-judge-ruling
 https://www.techpowerup.com/355997/valve-continues-to-use-human-artists-for-steam-winter-sale
 https://wccftech.com/insane-ai-compression-developer-fits-an-entire-8979-parameter-neural-tts-model-inside-one-2-8-kb-qr-code-unlocking-real-time-offline-voice-ai-on-3-esp32-microcontrollers
+https://www.dexerto.com/sports/lebron-james-has-officially-outlasted-the-infamous-2015-fkery-tweet-3438294
+https://www.techpowerup.com/355998/your-new-gaming-pc-needs-an-os-and-windows-11-pro-is-only-usd-9-97
+https://wccftech.com/tsmc-soic-3d-packaging-memory-foundry-ai-chips
+https://www.kitguru.net/desktop-pc/gaming-rig/james-dawson/msi-call-of-duty-modern-warfare-4-featured-build
