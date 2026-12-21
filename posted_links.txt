@@ -1,7 +1,3 @@
-https://www.gamespot.com/articles/how-to-play-tennis-and-all-court-locations-in-gta-6
-https://www.pcgamer.com/hardware/the-canonical-usb-microphone-is-still-great-and-now-a-total-steal-for-usd70
-https://www.videogameschronicle.com/guide/grand-theft-auto-6-complete-walkthrough-hub
-https://insider-gaming.com/stranger-than-heaven-controls-common-sense
 https://www.rockpapershotgun.com/warhammer-40000-dawn-of-war-4-gets-a-model-painter-demo-so-you-can-make-a-mess-of-your-orks-necrons-space-marines-and-admech-before-they-even-hit-the-battlefield
 https://www.eurogamer.net/warframe-tau-dev-stream-december-9th
 https://www.gematsu.com/2026/11/team-cherry-presents-and-studio-stobie-announce-moody-platform-adventure-game-radio-rain-for-pc
@@ -2498,3 +2494,7 @@ https://www.techradar.com/tech/how-well-do-you-remember-the-most-important-tech-
 https://www.techpowerup.com/356011/longsys-launches-its-first-lpdimm-bringing-low-power-high-bandwidth-memory-to-edge-ai-devices
 https://wccftech.com/amd-epyc-9006-sp8-server-cpus-enter-full-production-128-zen-6-cores-mainstream
 https://www.techradar.com/pro/2027-is-the-year-ai-has-to-show-its-receipts-new-study-claims-barely-any-businesses-can-prove-ai-is-making-things-better-for-them-just-yet
+https://www.dexerto.com/entertainment/openai-shuts-down-rogue-ai-agents-that-built-a-video-game-for-their-wedding-3438605
+https://www.techpowerup.com/356012/intel-secures-usd-2-2-billion-order-for-crescent-island-gpus
+https://wccftech.com/gigabyte-aero-aion-gaming-laptop-ces-2027-leak
+https://www.techradar.com/entertainment/how-to-watch-fox-nation-from-outside-the-us
