@@ -1,6 +1,3 @@
-https://www.pcgamer.com/games/grand-theft-auto/gta-6-missing-persons-locations
-https://www.techpowerup.com/355230/intel-razor-lake-ax-mop-chip-pictured-with-four-lp5x-memory-pads-memory-not-included
-https://www.techradar.com/entertainment/how-to-watch/how-to-watch-sidelined-3-endgame-on-tubi-its-free
 https://www.tomshardware.com/live/news/black-friday-2026-day-two
 https://wccftech.com/old-crypto-mining-rigs-pcie-x1-risers-local-ai-inference-quadro-rtx-4000
 https://wccftech.com/apple-2026-macbook-pro-14-m6-amazon-deal
@@ -2498,3 +2495,6 @@ https://www.guru3d.com/story/msis-new-qdoled-gaming-monitors-reach-750hz-in-hd-m
 https://www.guru3d.com/story/amd-radeon-rx-9000-price-increases-reportedly-delayed-until-january-2027
 https://www.guru3d.com/story/keychron-warns-of-malware-in-official-assist-and-qmk-toolbox-downloads
 https://www.techradar.com/gaming/the-division-2-echoes-of-central-park-composer-says-he-felt-responsible-for-a-larger-piece-of-a-more-intimate-story-but-feels-challenged-in-the-healthiest-way-possible-working-on-different-types-of-scores-like-star-wars-outlaws
+https://www.eurogamer.net/sony-playstation-us-tariff-refunds-case-judge-ruling
+https://www.techpowerup.com/355997/valve-continues-to-use-human-artists-for-steam-winter-sale
+https://wccftech.com/insane-ai-compression-developer-fits-an-entire-8979-parameter-neural-tts-model-inside-one-2-8-kb-qr-code-unlocking-real-time-offline-voice-ai-on-3-esp32-microcontrollers
