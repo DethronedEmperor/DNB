@@ -1,6 +1,3 @@
-https://overclock3d.net/news/software/no-mans-sky-gains-amd-fsr-4-1-support-on-pc-with-update-7-15
-https://www.guru3d.com/story/samsung-reportedly-develops-500pluslayer-nand-with-15tb-die-capacity
-https://www.ign.com/articles/unnecessary-nintendo-switch-2-accessory-deals-black-friday-2026
 https://www.gamespot.com/articles/how-to-play-tennis-and-all-court-locations-in-gta-6
 https://www.pcgamer.com/hardware/the-canonical-usb-microphone-is-still-great-and-now-a-total-steal-for-usd70
 https://www.videogameschronicle.com/guide/grand-theft-auto-6-complete-walkthrough-hub
@@ -2498,3 +2495,6 @@ https://www.gematsu.com/2026/12/mortal-shell-ii-sales-top-one-million
 https://www.techpowerup.com/356009/esgaming-introduces-torrent-pro-series-aio-liquid-coolers-with-vortex-lighting
 https://wccftech.com/cliff-bleszinski-ai-developers-tim-sweeney-2027-new-gaming-era
 https://www.techradar.com/tech/how-well-do-you-remember-the-most-important-tech-news-of-2026-try-your-hand-at-the-big-techradar-quiz-of-the-year
+https://www.techpowerup.com/356011/longsys-launches-its-first-lpdimm-bringing-low-power-high-bandwidth-memory-to-edge-ai-devices
+https://wccftech.com/amd-epyc-9006-sp8-server-cpus-enter-full-production-128-zen-6-cores-mainstream
+https://www.techradar.com/pro/2027-is-the-year-ai-has-to-show-its-receipts-new-study-claims-barely-any-businesses-can-prove-ai-is-making-things-better-for-them-just-yet
