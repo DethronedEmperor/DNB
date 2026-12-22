@@ -1,6 +1,3 @@
-https://www.dexerto.com/twitch/twitchs-new-ceo-is-a-big-gamer-and-he-already-wants-to-find-out-what-needs-fixing-3433857
-https://www.tomshardware.com/pc-components/gpus/congressman-accuses-nvidia-trump-of-violating-constitutional-restrictions-on-gpu-export-fees-to-china-they-were-trying-to-do-something-illegal-says-gregory-meeks
-https://www.techpowerup.com/355474/ymtc-set-to-surpass-sk-hynix-in-nand-production-by-the-end-of-2027
 https://wccftech.com/dispatch-season-2-confirmed-adhoc-studio-aaron-paul
 https://www.kitguru.net/components/cooling/joao-silva/msi-confirms-lga1851-coolers-works-out-of-the-box-on-intel-lga1954-based-platforms
 https://www.techradar.com/vpn/vpn-privacy-security/is-digital-privacy-a-luxury-how-deals-on-smart-tvs-wearables-and-home-security-expose-everyday-shoppers
@@ -2498,3 +2495,6 @@ https://insider-gaming.com/watch-first-legend-of-zelda-live-action-movie-trailer
 https://www.eurogamer.net/legend-of-zelda-movie-trailer-nintendo-direct-sam-neill
 https://www.tomshardware.com/pc-components/ssds/phison-adds-post-quantum-cryptography-to-its-mainstream-e28-and-e37t-pcie-5-0-ssd-controllers-now-in-mass-production-pcie-6-0-x3-enterprise-controller-gets-it-from-the-start
 https://www.techradar.com/ai-platforms-assistants/if-thats-enough-to-satisfy-you-then-i-wont-make-anime-anymore-ai-is-coming-for-my-favorite-anime-now-and-im-starting-to-understand-why-artists-like-yuji-tokuno-are-so-angry
+https://www.pcgamer.com/games/halo/halo-combat-evolveds-development-will-be-adapted-into-a-satirical-comedy-movie-about-how-bungie-got-swallowed-whole-by-microsoft-and-very-nearly-destroyed-themselves
+https://www.dexerto.com/roblox/roblox-responds-after-being-sued-by-us-government-over-unlawful-conduct-3438776
+https://www.tomshardware.com/tech-industry/artificial-intelligence/intel-reportedly-lands-up-to-usd22-billion-in-crescent-island-ai-gpu-commitments-from-chinese-cloud-giants-alibaba-bytedance-and-tencent-said-to-want-over-two-million-accelerators
