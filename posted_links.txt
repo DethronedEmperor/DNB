@@ -1,7 +1,3 @@
-https://www.ign.com/articles/rockstar-hinted-at-gta-6s-big-early-game-twist-without-any-of-us-realizing
-https://www.gamespot.com/articles/free-games-epic-games-store-mobile/1100-6530257
-https://www.pcgamer.com/games/grand-theft-auto/gta-6-cuban-hermes-throwback-location-gta-vice-city
-https://www.videogameschronicle.com/guide/gta-6-cash-injections-mission-walkthrough
 https://insider-gaming.com/skydance-8000-layoffs
 https://www.rockpapershotgun.com/german-ubisoft-employees-pen-scathing-open-letter-over-the-studios-rto-mandate-claiming-staff-were-discouraged-from-taking-legal-action-against-the-company
 https://www.eurogamer.net/halo-new-developer-announced-activision-methodical-games
@@ -2498,3 +2494,7 @@ https://www.rockpapershotgun.com/relaxing-gem-cutting-game-abyssal-lapidary-remi
 https://www.tomshardware.com/tech-industry/semiconductors/asml-and-eu-condemn-new-us-bans-on-chipmaking-equipment-for-china-warn-servicing-curbs-could-worsen-chip-shortages-and-put-ip-at-risk
 https://www.kitguru.net/tech-news/mustafa-mahmoud/analysts-share-the-most-pre-ordered-ps5-games-of-2027-so-far
 https://www.techradar.com/pro/openai-voyager-will-get-its-latest-ai-tools-to-businesses-and-researchers-to-help-solve-the-worlds-biggest-problems
+https://www.ign.com/articles/person-who-used-chatgpt-to-clone-indie-devs-game-in-20-minutes-says-he-wanted-to-teach-him-a-lesson-for-being-anti-ai
+https://www.gematsu.com/2026/12/white-album2-visual-enhanced-announced-for-switch-pc
+https://www.dexerto.com/gaming/epic-games-boss-tim-sweeney-warns-game-devs-face-severe-layoffs-if-they-dont-adopt-ai-in-2027-3438765
+https://www.tomshardware.com/tech-industry/artificial-intelligence/google-tpus-will-close-in-on-nvidias-hbm-share-for-ai-accelerators-next-year-report-claims-the-two-companies-will-consume-71-9-percent-of-global-hbm-supply-in-2027
