@@ -1,7 +1,3 @@
-https://www.rockpapershotgun.com/crusader-kings-3s-director-admits-to-using-ai-to-help-write-its-latest-dlc-and-concludes-that-the-main-problem-is-the-writing-was-bad-not-how-it-was-written
-https://www.eurogamer.net/guilty-gear-strive-modern-controls-nexus-simplified
-https://www.gematsu.com/2026/12/fareidolia-agf-2026-developer-commentary-demo-gameplay
-https://www.dexerto.com/uncategorized/mrbeast-contestant-falls-43-seconds-short-of-166k-in-100-hour-gta-6-challenge-3434354
 https://www.tomshardware.com/tech-industry/policy/at-least-300-companies-routed-usd108-million-in-nvidia-gpus-to-russia-despite-sanctions-chips-later-found-in-ai-drones-and-cruise-missiles-jetson-chips-discovered-in-wreckage
 https://www.techpowerup.com/355527/this-week-in-gaming-week-50
 https://wccftech.com/china-moore-threads-delivers-20000-mtt-s5000-gpus-single-ai-cluster
@@ -2498,3 +2494,7 @@ https://www.techradar.com/pro/progress-cannot-come-without-guardrails-and-expect
 https://www.ign.com/articles/sonos-arc-ultra-soundbar-deal-december-2026
 https://www.techpowerup.com/356051/steamos-3-10-update-enables-nvidia-support-with-no-hacky-workarounds
 https://wccftech.com/roundup/fable-everything-we-know-reboot-rpg-pc-ps5-xbox
+https://www.ign.com/articles/rockstar-explains-why-it-brought-back-that-character-in-gta-6s-story
+https://insider-gaming.com/best-mobile-games-to-play-with-friends-online
+https://www.techpowerup.com/356053/modder-activates-disabled-cores-on-nvidias-a30x-using-a-raspberry-pi
+https://wccftech.com/samsung-5200-nit-qd-oled-panel-with-next-gen-nano-gap-tech-83-inch-designs
