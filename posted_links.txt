@@ -1,6 +1,3 @@
-https://www.techradar.com/pro/nvidia-reveals-an-all-new-space-data-center-ai-system-launching-with-spacex
-https://overclock3d.net/news/cpu_mainboard/asus-tease-their-intel-z990-motherboard-range-ahead-of-ces-2027
-https://www.guru3d.com/story/gskill-removes-software-downloads-following-suspected-website-malware-attack
 https://www.ign.com/articles/ed-boon-shuts-down-mortal-kombat-reboot-rumors
 https://www.gamespot.com/articles/gta-6-collectible-cards-lummox-county
 https://www.pcgamer.com/games/life-sim/stardew-valley-players-are-theorizing-next-years-1-7-update-will-expand-the-soulless-corporate-jojamart-route
@@ -2498,3 +2495,6 @@ https://wccftech.com/epic-daniel-vogel-ai-gpt-ada-male-maldives-gta-6
 https://www.tomshardware.com/pc-components/gpus/usd8-million-computer-component-theft-ring-busted-15-suspects-indicted-after-california-warehouses-and-trucks-hit-group-also-tried-to-steal-usd5-2-million-of-gear-from-chicago-warehouses-but-failed
 https://www.techradar.com/pro/apple-starts-shipping-its-first-us-made-mac-minis-in-what-it-says-marks-a-new-chapter-in-its-american-manufacturing
 https://www.dexerto.com/entertainment/man-fined-160-after-neighbors-call-police-over-his-5am-alarm-clock-3438915
+https://www.dexerto.com/food/mcdonalds-reportedly-testing-late-night-hours-with-simplified-menu-3438914
+https://www.techpowerup.com/356048/sony-patent-proposes-predictive-ai-system-and-magnets-to-press-controller-buttons-before-you
+https://wccftech.com/155k-parameter-llm-runs-on-casio-calculator
