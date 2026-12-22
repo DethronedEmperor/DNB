@@ -1,6 +1,3 @@
-https://www.pcgamer.com/gaming-industry/andrew-hulshult-composer-for-amid-evil-dusk-and-doom-has-almost-5-000-hours-in-hunt-showdown-i-feel-like-ive-corrupted-most-of-the-new-blood-developers
-https://www.videogameschronicle.com/blog/podcast/podcast-the-game-informer-vault-belongs-in-a-museum
-https://insider-gaming.com/can-you-kill-andy-in-gta-6-cellerica-mission-explained
 https://www.rockpapershotgun.com/crusader-kings-3s-director-admits-to-using-ai-to-help-write-its-latest-dlc-and-concludes-that-the-main-problem-is-the-writing-was-bad-not-how-it-was-written
 https://www.eurogamer.net/guilty-gear-strive-modern-controls-nexus-simplified
 https://www.gematsu.com/2026/12/fareidolia-agf-2026-developer-commentary-demo-gameplay
@@ -2498,3 +2495,6 @@ https://wccftech.com/microsoft-isnt-done-cutting-windows-11s-ram-usage-with-more
 https://www.techradar.com/science/robotics/figure-ai-has-400-robots-loading-dishwashers-and-none-of-them-are-doing-it-well-yet
 https://www.ign.com/articles/lenovo-legion-5a-gaming-laptop-deal-december-2026
 https://www.techradar.com/pro/progress-cannot-come-without-guardrails-and-expectations-the-ai-industry-carries-their-weight-democrats-want-to-tax-the-electricity-used-by-ai-data-centers-to-try-and-raise-more-than-usd440-billion-to-help-workers-and-communities
+https://www.ign.com/articles/sonos-arc-ultra-soundbar-deal-december-2026
+https://www.techpowerup.com/356051/steamos-3-10-update-enables-nvidia-support-with-no-hacky-workarounds
+https://wccftech.com/roundup/fable-everything-we-know-reboot-rpg-pc-ps5-xbox
