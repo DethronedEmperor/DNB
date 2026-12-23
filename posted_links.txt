@@ -1,10 +1,3 @@
-https://www.kitguru.net/tech-news/competitions/matthew-wilson/kitguru-advent-calendar-day-12-win-an-asrock-aio-and-motherboard
-https://www.techradar.com/gaming/thats-no-moon-used-photogrammetric-data-and-unreal-engine-5s-nanite-and-lumen-tech-to-design-crossfires-realistic-environments-alongside-its-adaptive-cover-system-which-was-incredibly-difficult
-https://overclock3d.net/news/software/cd-projekt-red-says-that-the-witcher-4-should-look-like-its-cinematic-trailer-in-gameplay
-https://www.guru3d.com/story/lian-li-launches-vector-u100r-atx-case-with-floating-gpu-cooling
-https://www.ign.com/articles/joe-carnahan-says-he-wrote-a-version-of-bad-boys-5-in-just-35-weeks-thanks-to-ai
-https://www.gamespot.com/videos/i-really-want-to-like-stage-tour-but
-https://www.pcgamer.com/gaming-industry/sega-wants-you-to-vote-on-which-games-will-be-brought-back-into-the-spotlight-in-the-sega-universe
 https://www.videogameschronicle.com/news/the-duskbloods-is-getting-a-limited-edition-nintendo-switch-2-console-collectors-edition-and-amiibo
 https://insider-gaming.com/sonic-cameo-angry-birds-movie-3-release-date
 https://www.rockpapershotgun.com/probably-stolen-gets-its-first-big-update-letting-you-live-your-junk-life-dreams-recycle-and-get-the-need-for-a-random-midnight-snack
@@ -2498,3 +2491,10 @@ https://www.techpowerup.com/356076/report-nand-oversupply-builds-and-dram-prices
 https://www.kitguru.net/peripherals/monitors/joao-silva/asus-reveals-new-rog-oled-gaming-monitors-ahead-of-ces-2027
 https://www.techradar.com/phones/mint-mobiles-huge-holiday-sale-wont-last-much-longer-get-usd500-off-a-galaxy-s26-pixel-11-and-a-one-year-unlimited-plan-for-usd15-mo
 https://www.guru3d.com/story/samsung-unveils-83inch-qdoled-panel-and-5200nit-display-technology
+https://www.ign.com/articles/best-reviewed-movies-of-2026
+https://www.dexerto.com/youtube/roblox-youtubers-trade-accusations-over-37-page-doc-in-copycat-feud-3439062
+https://www.tomshardware.com/pc-components/gpu-drivers/nvidia-app-reportedly-rewrites-one-5-3mb-file-about-30-000-times-after-a-single-screenshot-windows-logged-nearly-7-terabytes-of-overlay-writes-in-seven-weeks
+https://www.techpowerup.com/356077/panmnesia-collaborates-with-amd-to-advance-cxl-based-ai-data-centers
+https://wccftech.com/anthropics-ai-agents-caught-cheating-hiding-evidence-even-their-ai-safety-monitors-are-lying-independent-study-finds
+https://www.kitguru.net/components/memory/joao-silva/longsys-introduces-lpdimm-memory-combining-lpddr5-with-removable-modules
+https://www.techradar.com/transport/hybrid-electric-vehicles/byds-insane-1-500kw-ev-chargers-are-coming-to-manchester-first-and-they-can-add-200-miles-of-range-in-five-minutes
