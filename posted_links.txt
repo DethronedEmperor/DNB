@@ -1,6 +1,3 @@
-https://wccftech.com/eight-converted-nvidia-cmp-170hx-mining-gpus-640-gb-memory-for-8k-500-tokens-in-deepseek-v4-1
-https://www.kitguru.net/components/cooling/joao-silva/formula-v-line-unveils-ice-jet-glow-and-ice-nova-coolers
-https://www.techradar.com/gaming/saros-composer-says-the-game-leans-into-cosmic-horror-he-only-let-rip-on-at-certain-points-after-carcosa-had-room-to-escalate-and-develop-wed-look-at-the-physicality-of-the-level-and-choose-instruments-that-linked-up-with-what-you-were-seeing
 https://overclock3d.net/news/misc/nvidia-shield-2-device-appears-in-youtube-and-android-code
 https://www.guru3d.com/story/nova-lake-leak-claims-most-cpu-tiles-will-use-tsmc-n2p-instead-of-intel-18ap
 https://www.ign.com/articles/divinity-potential-companion-spotted-concept-art
@@ -2498,3 +2495,6 @@ https://wccftech.com/saber-ceo-kotor-2-remake-likely-mass-effect-maybe
 https://www.ign.com/articles/bose-smart-ultra-soundbar-amazon-deal-december-2026
 https://www.ign.com/articles/obsession-director-curry-barkers-next-movie-anything-but-ghosts-has-a-hilarious-easter-egg-in-its-first-trailer
 https://www.techpowerup.com/356087/nvidia-apps-screenshot-gallery-may-be-causing-excessive-ssd-writes
+https://www.ign.com/articles/im-trying-to-get-into-the-mind-of-those-guys-jonathan-majors-reacts-to-kang-the-conquerors-fate-in-avengers-doomsday
+https://www.techpowerup.com/356088/gigabyte-teases-an-amd-ryzen-version-of-its-next-aorus-master-laptop
+https://www.techradar.com/pro/an-indian-startup-built-an-ev-motor-with-zero-rare-earth-magnets-to-bypass-china-and-claims-5-to-10-better-range-than-standard-motors
