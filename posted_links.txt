@@ -1,7 +1,3 @@
-https://www.ign.com/articles/the-reason-why-cd-projekt-red-finds-casting-a-list-stars-extremely-valuable
-https://www.gamespot.com/articles/hollow-knight-silksong-sea-of-sorrow-squib-jig-locations
-https://www.pcgamer.com/games/the-witcher/ciris-actor-for-the-witcher-4-says-shes-been-battling-with-my-own-imposter-syndrome-but-that-it-ties-in-quite-well-with-ciris-path-to-becoming-a-witcher
-https://www.videogameschronicle.com/news/sega-is-asking-fans-to-vote-for-its-10-selected-titles-for-2027-to-decide-which-classic-ips-get-new-merch-and-events
 https://insider-gaming.com/xbox-issues-statement-on-ai-mods-banning-accounts-over-gta-6-achievement
 https://www.rockpapershotgun.com/this-week-in-pc-games-fight-an-alien-horde-in-a-mech-carrying-a-bullet-factory-on-its-back-find-your-twin-in-a-monochromatic-crowd-and-travel-japans-low-poly-lowlands-in-the-cabin-of-a-retro-train
 https://www.eurogamer.net/next-remedy-game-unlike-control-resonant
@@ -2498,3 +2494,7 @@ https://www.pcgamer.com/games/action/team-cherry-delivers-for-the-holidays-a-new
 https://www.dexerto.com/sports/kevin-durants-lawyer-calls-out-nike-for-improperly-cutting-ties-with-the-nba-star-3439091
 https://wccftech.com/amd-piledriver-cpus-like-the-fx-8370e-gain-up-to-6-5x-in-specific-tests-with-proposed-gcc-patches
 https://www.techradar.com/pro/proton-launches-a-free-and-private-translator-to-make-sure-your-personal-details-stay-protected-online
+https://www.ign.com/articles/path-of-exile-2-patch-notes-published-early-and-immediately-pulled-but-it-seems-like-they-fix-one-of-the-games-most-annoying-bugs
+https://www.eurogamer.net/hollow-knight-silksong-second-expansion-steelslayer
+https://www.dexerto.com/kick/luminosity-co-owner-xposed-offers-toronto-maple-leafs-2m-to-fire-clueless-head-coach-3439101
+https://www.techradar.com/home/smart-speakers/apple-homepod-mini-2-review
