@@ -1,10 +1,3 @@
-https://www.rockpapershotgun.com/all-hope-is-not-lost-for-wild-arms-successor-armed-fantasia-despite-its-apparent-cancellation-as-its-devs-share-their-intent-to-get-it-made
-https://www.eurogamer.net/cyberpunk-2077-credits-modders-patch-2-51
-https://www.gematsu.com/2026/12/romance-of-the-three-kingdoms-xv-announced
-https://www.dexerto.com/gaming/free-browser-extension-automatically-claims-free-games-on-steam-and-epic-games-store-3436195
-https://www.tomshardware.com/tech-industry/data-centers/two-thirds-of-planned-texas-data-centers-dont-have-customers-yet-as-phantom-ai-projects-increase-power-requests-risk-driving-homeowners-utility-prices-much-higher
-https://www.techpowerup.com/355755/modder-gets-gta-vice-city-running-on-gta-6s-in-game-phone
-https://wccftech.com/modder-combines-nvidia-reflex-2-frame-wrap-with-6x-frame-generation-in-cyberpunk-2077
 https://www.kitguru.net/tech-news/competitions/matthew-wilson/kitguru-advent-calendar-day-12-win-an-asrock-aio-and-motherboard
 https://www.techradar.com/gaming/thats-no-moon-used-photogrammetric-data-and-unreal-engine-5s-nanite-and-lumen-tech-to-design-crossfires-realistic-environments-alongside-its-adaptive-cover-system-which-was-incredibly-difficult
 https://overclock3d.net/news/software/cd-projekt-red-says-that-the-witcher-4-should-look-like-its-cinematic-trailer-in-gameplay
@@ -2498,3 +2491,10 @@ https://wccftech.com/chinas-new-qwen-based-4b-ai-model-can-play-games-without-ge
 https://www.kitguru.net/components/power-supplies/joao-silva/fsp-unveils-enerxcube-atx-psus-with-built-in-batteries
 https://www.techradar.com/pro/grab-an-usd800-saving-on-this-rtx-5070-ti-acer-creator-laptop-for-christmas-with-ryzen-ai-cpu-usd1-600-16-inch-rig-gets-16gb-ddr5-4-67-megapixel-screen
 https://www.guru3d.com/story/asustor-showcases-ryzenpowered-nas-systems-and-postquantum-security-at-ces-2027
+https://www.ign.com/articles/new-mass-effect-game-saber-interactive
+https://insider-gaming.com/ninjas-in-pyjamas-and-oh-my-god-leave-lpl
+https://www.rockpapershotgun.com/nvidias-political-melodrama-makes-more-sense-when-you-look-at-how-its-sold-graphics-cards-for-the-past-20-years
+https://www.techpowerup.com/356076/report-nand-oversupply-builds-and-dram-prices-ease-in-2027
+https://www.kitguru.net/peripherals/monitors/joao-silva/asus-reveals-new-rog-oled-gaming-monitors-ahead-of-ces-2027
+https://www.techradar.com/phones/mint-mobiles-huge-holiday-sale-wont-last-much-longer-get-usd500-off-a-galaxy-s26-pixel-11-and-a-one-year-unlimited-plan-for-usd15-mo
+https://www.guru3d.com/story/samsung-unveils-83inch-qdoled-panel-and-5200nit-display-technology
