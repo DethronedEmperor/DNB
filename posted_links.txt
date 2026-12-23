@@ -1,7 +1,3 @@
-https://www.eurogamer.net/the-game-awards-2026-gta-6-award-winners
-https://www.gematsu.com/2026/12/vivid-world-coming-to-switch-2-and-switch-on-december-24-in-japan-and-asia-december-28-in-the-west
-https://www.dexerto.com/twitch/vtuber-goes-viral-explaining-her-rare-disease-after-twitch-partner-mocks-her-voice-3436128
-https://www.tomshardware.com/tech-industry/big-tech/nvidia-to-tackle-chip-smuggling-by-leasing-advanced-ai-chips-to-regional-cloud-providers-rather-than-selling-them-end-to-end-compliance-business-model-means-nvidia-will-retain-ownership-of-chips-for-entire-useful-lifespan-starting-with-vera-rubin
 https://www.techpowerup.com/355743/msis-rtx-5070-doctor-doom-edition-arrives-ahead-of-avengers-doomsday
 https://wccftech.com/anthropics-interpretability-tools-translated-claude-mythos-internal-state-into-words-like-wtf-im-livid-and-gaslighting-after-a-user-edited-its-memory
 https://www.kitguru.net/gaming/matthew-wilson/the-witcher-4-trailer-confirms-lady-gaga-role-and-return-to-cintra
@@ -2498,3 +2494,7 @@ https://www.dexerto.com/entertainment/real-life-home-alone-bandits-steal-womans-
 https://www.tomshardware.com/tech-industry/artificial-intelligence/pewdiepies-uncensored-odysseus-ai-agent-hit-by-critical-prompt-injection-flaw-rss-headlines-and-calendar-invites-can-execute-malicious-commands-with-no-stable-patch-yet
 https://www.techpowerup.com/356074/dark-project-announces-the-eteron-wireless-gaming-headset
 https://www.techradar.com/phones/all-i-want-for-christmas-is-ai-guardrails-even-if-i-know-its-probably-too-late
+https://insider-gaming.com/top-10-games-of-2026
+https://www.dexerto.com/youtube/mit-launches-youtube-wrapped-alternative-that-reveals-misinformation-youve-watched-3439043
+https://www.kitguru.net/gaming/matthew-wilson/blizzard-plans-to-slow-down-wow-forever-balance-changes
+https://www.techradar.com/entertainment/how-to-watch/what-to-watch-over-christmas-best-picks-on-netflix-prime-disney-and-more
