@@ -1,7 +1,3 @@
-https://www.gamespot.com/articles/resident-evil-requiem-first-story-dlc-revisits-the-man-behind-umbrella-horrors
-https://www.pcgamer.com/games/grand-theft-auto/gta-6-devils-rope-gauntlet
-https://www.videogameschronicle.com/news/heres-everything-announced-at-the-game-awards-2026
-https://insider-gaming.com/microsoft-reacts-to-xbox-boycott-following-big-walks-tga-speech
 https://www.rockpapershotgun.com/we-take-human-rights-seriously-insist-microsoft-after-big-walk-devs-call-on-people-to-cancel-your-game-pass-over-israel-war-links-during-game-awards-speech
 https://www.eurogamer.net/big-walk-xbox-boycott-free-palestine
 https://www.gematsu.com/2026/12/mega-man-anniversary-special-broadcast-set-for-december-16
@@ -2498,3 +2494,7 @@ https://www.techpowerup.com/356072/heavys-launches-h-pro-next-generation-premium
 https://wccftech.com/best-buy-ships-2700-asus-rog-zephyrus-g16-in-loose-packaging
 https://www.kitguru.net/tech-news/mustafa-mahmoud/bungie-wants-to-turn-destiny-2-into-our-forever-home-following-its-unvaulting
 https://www.techradar.com/transport/hybrid-electric-vehicles/slates-cut-price-ev-pickup-officially-goes-into-production-youre-about-to-see-a-lot-more-of-this-sub-usd25k-electric-truck-on-the-roads-next-year
+https://www.pcgamer.com/software/platforms/steam-is-a-strip-mall-now
+https://www.dexerto.com/tiktok/food-reviewer-exposes-restaurant-that-made-him-pay-and-tip-before-serving-any-food-3438997
+https://www.tomshardware.com/tech-industry/artificial-intelligence/custom-ai-chips-projected-to-outsell-gpus-in-2027-how-ai-agents-threaten-nvidias-cuda-moat-why-hyperscalers-are-building-their-own-silicon-and-the-risk-of-going-custom
+https://www.techradar.com/computing/windows/winrust-is-a-turbo-button-for-windows-11-that-speeds-up-search-by-185x-and-lowers-ram-use-by-87-percent-which-is-pretty-incredible-but-there-are-catches
