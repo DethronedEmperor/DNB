@@ -1,5 +1,3 @@
-https://www.gematsu.com/2026/12/halo-campaign-evolved-firefight-update-launches-december-15
-https://www.dexerto.com/entertainment/tennis-star-taylor-fritz-reveals-he-grinded-wow-forever-to-help-him-win-750k-tournament-3436497
 https://www.tomshardware.com/3d-printing/3d-scanning/enthusiast-builds-open-source-photogrammetry-3d-scanner-using-lego-and-an-esp32-microcontroller-handles-servo-motors-to-manipulate-subject-automatically-captures-images-on-smartphone-via-bluetooth
 https://www.techpowerup.com/355790/samsung-to-start-hbm4e-mass-production-in-march-2027-months-ahead-of-schedule
 https://wccftech.com/developer-gets-nvidia-and-amd-gpus-to-share-vram-directly-boosting-ai-training-performance-by-20-with-two-older-gaming-gpus
@@ -2498,3 +2496,5 @@ https://www.techradar.com/home/smart-speakers/apple-homepod-mini-2-review
 https://www.ign.com/articles/the-explanation-for-doctor-dooms-overpowered-magic-in-avengers-doomsday-was-hidden-under-his-mask-the-entire-time
 https://www.dexerto.com/entertainment/tech-workers-are-reportedly-hiring-witches-psychics-to-get-ahead-in-ai-3439067
 https://www.techradar.com/pro/major-study-finds-the-pushback-against-ai-generated-slop-content-has-truly-begun-with-gen-z-leading-the-fight
+https://www.dexerto.com/entertainment/robotics-company-puts-400-humanoid-robots-in-a-warehouse-to-wash-dishes-24-7-3439116
+https://www.techradar.com/audio/wireless-headphones/lewitt-lw6-review
