@@ -1,9 +1,3 @@
-https://wccftech.com/ai-agents-on-eindhoven-universitys-supercomputer-now-verify-a-notoriously-hard-chip-design-in-under-3-hours-smashing-a-job-that-takes-human-specialists-months
-https://www.kitguru.net/gaming/operating-systems/joao-silva/microsoft-shares-plans-for-software-driven-windows-gaming-performance-gains-in-2027
-https://www.techradar.com/ai-platforms-assistants/anthropic-has-a-wet-lab-and-now-i-am-full-on-freaking-out
-https://overclock3d.net/news/software/ubisofts-skull-and-bones-is-now-available-for-free-on-pc
-https://www.guru3d.com/story/nvidia-reflex-2-launches-across-all-rtx-gpus-with-frame-warp
-https://www.ign.com/articles/why-gta-6-fans-think-an-easter-egg-hints-at-a-gta-4-remaster-or-liberty-city-expansion
 https://www.gamespot.com/articles/resident-evil-requiem-first-story-dlc-revisits-the-man-behind-umbrella-horrors
 https://www.pcgamer.com/games/grand-theft-auto/gta-6-devils-rope-gauntlet
 https://www.videogameschronicle.com/news/heres-everything-announced-at-the-game-awards-2026
@@ -2498,3 +2492,9 @@ https://www.tomshardware.com/pc-components/gpu-drivers/community-made-noexcuse-m
 https://www.techpowerup.com/356071/asustor-brings-out-the-big-guns-at-ces-2027-with-the-flagship-nases-in-the-west
 https://wccftech.com/cmu-flashcua-qwen4-35b-real-time-computer-use-agent-openai-skydive
 https://www.techradar.com/cameras/drones/an-aviation-startup-has-been-showing-off-its-new-evtol-aircraft-that-takes-off-like-a-drone-but-cruises-like-a-plane-and-it-was-built-in-just-82-days
+https://www.gematsu.com/2026/12/serial-world-delayed-to-2027
+https://www.dexerto.com/gta/ex-gta-dev-says-rockstar-will-outdo-gta-6-by-using-ai-to-make-red-dead-redemption-3-3439033
+https://www.techpowerup.com/356072/heavys-launches-h-pro-next-generation-premium-wireless-headphones-featuring-patented-eight-speaker-technology-lossless-audio-and-ultra-low-latency-g
+https://wccftech.com/best-buy-ships-2700-asus-rog-zephyrus-g16-in-loose-packaging
+https://www.kitguru.net/tech-news/mustafa-mahmoud/bungie-wants-to-turn-destiny-2-into-our-forever-home-following-its-unvaulting
+https://www.techradar.com/transport/hybrid-electric-vehicles/slates-cut-price-ev-pickup-officially-goes-into-production-youre-about-to-see-a-lot-more-of-this-sub-usd25k-electric-truck-on-the-roads-next-year
