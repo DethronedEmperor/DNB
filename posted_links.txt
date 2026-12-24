@@ -1,7 +1,3 @@
-https://insider-gaming.com/until-dawn-2-locked-to-30-fps-on-ps5-and-ps5-pro-consoles
-https://www.rockpapershotgun.com/were-making-a-game-that-people-remember-saber-directors-say-knights-of-the-old-republic-remake-will-be-faithful-but-not-just-a-retread-of-the-original-rpg
-https://www.eurogamer.net/nintendo-guidelines-switch-eshop-shovelware
-https://www.gematsu.com/2026/12/robot-party-brawler-crushed-nuts-announced-for-ps5-xbox-series-xbox-one-switch-and-pc-now-available-for-pc
 https://www.dexerto.com/gaming/new-multiplayer-game-is-like-among-us-but-you-pretend-to-be-an-npc-3436942
 https://www.tomshardware.com/tech-industry/artificial-intelligence/googles-antigravity-ai-tool-patched-after-it-was-caught-writing-287gb-to-an-ssd-in-3-5-hours-ate-20-percent-of-a-drives-lifespan-excessive-writes-and-rewrites-attributed-to-background-task-tracking
 https://www.techpowerup.com/355729/own-word-excel-and-access-on-your-pc-with-a-lifetime-office-license-for-usd-29-97
@@ -2498,3 +2494,7 @@ https://www.techradar.com/gaming/ps5/ps5-stock-updates-the-best-retailers-to-fol
 https://www.eurogamer.net/ai-malware-attacks-vimms-lair-brotato-steam-workshop-mods
 https://www.kitguru.net/tech-news/mustafa-mahmoud/sekiro-no-defeat-anime-gets-new-trailer-ahead-of-january-release-date
 https://www.techradar.com/audio/google-pixels-new-now-playing-update-essentially-allows-your-phone-to-openly-admit-how-frequently-it-spies-on-you
+https://www.gematsu.com/2026/12/famitsu-sales-12-14-26-12-20-26
+https://www.tomshardware.com/tech-industry/artificial-intelligence/a-macbook-pro-could-run-ai-as-capable-as-claude-fable-5-by-mid-2027-laptop-sized-models-are-five-to-seven-months-behind-on-coding-and-science-but-more-than-two-years-behind-on-facts
+https://wccftech.com/grand-theft-auto-vi-unofficial-pc-port-tequila-ray-tracing-nvidia-rtx
+https://www.techradar.com/pro/security/ikea-confirms-some-customer-details-exposed-following-data-breach-at-third-party-provider
