@@ -1,7 +1,3 @@
-https://www.dexerto.com/gaming/new-multiplayer-game-is-like-among-us-but-you-pretend-to-be-an-npc-3436942
-https://www.tomshardware.com/tech-industry/artificial-intelligence/googles-antigravity-ai-tool-patched-after-it-was-caught-writing-287gb-to-an-ssd-in-3-5-hours-ate-20-percent-of-a-drives-lifespan-excessive-writes-and-rewrites-attributed-to-background-task-tracking
-https://www.techpowerup.com/355729/own-word-excel-and-access-on-your-pc-with-a-lifetime-office-license-for-usd-29-97
-https://wccftech.com/leaked-table-reveals-intel-prepared-h910
 https://www.kitguru.net/components/cases/joao-silva/esgaming-reveals-enkido-neo-pc-case-with-full-mesh-psu-shroud
 https://www.techradar.com/pro/one-of-americas-top-universities-refuses-to-guarantee-classes-wont-be-taught-by-ai
 https://www.guru3d.com/story/vramshare-lets-nvidia-and-amd-cards-exchange-video-memory-directly-on-linux-report
@@ -2498,3 +2494,7 @@ https://www.gematsu.com/2026/12/famitsu-sales-12-14-26-12-20-26
 https://www.tomshardware.com/tech-industry/artificial-intelligence/a-macbook-pro-could-run-ai-as-capable-as-claude-fable-5-by-mid-2027-laptop-sized-models-are-five-to-seven-months-behind-on-coding-and-science-but-more-than-two-years-behind-on-facts
 https://wccftech.com/grand-theft-auto-vi-unofficial-pc-port-tequila-ray-tracing-nvidia-rtx
 https://www.techradar.com/pro/security/ikea-confirms-some-customer-details-exposed-following-data-breach-at-third-party-provider
+https://www.gematsu.com/2026/12/raiden-i-ii-dx-collection-announced
+https://www.tomshardware.com/software/programming/tiny-tsundere-ai-chatbot-runs-natively-on-casio-graphic-calculator-chats-at-1-token-per-second-and-has-no-manners-155k-parameter-model-refuses-to-do-math
+https://wccftech.com/wccftechs-best-role-playing-games-of-2026-a-stellar-year-for-turn-based-tactical-and-action-rpgs
+https://www.techradar.com/gaming/7-games-to-play-with-friends-and-family-over-the-holidays-with-must-have-nintendo-switch-exclusives-minigame-packed-party-titles-and-a-hilarious-free-to-play-option
