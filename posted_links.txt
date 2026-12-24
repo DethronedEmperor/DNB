@@ -1,7 +1,3 @@
-https://www.tomshardware.com/tech-industry/big-tech/nvidia-decides-that-now-is-a-good-time-to-teach-us-how-to-pronounce-its-name-then-doubles-down-with-something-even-worse
-https://www.techpowerup.com/355838/icy-dock-launches-exlink-mb409a4-slimsas-8i-sff-8654-to-pcie-4-0-x8-adapter-card-with-redriver
-https://wccftech.com/samsung-unveils-ufs-5-0-storage-10-8-gbs-speeds-ces-2027-honoree
-https://www.kitguru.net/gaming/matthew-wilson/eve-online-developer-warns-players-following-data-breach
 https://www.techradar.com/transport/hybrid-electric-vehicles/driverless-trucks-are-now-hauling-ikea-furniture-across-texas-kodiaks-semi-starts-regular-219-mile-journey-with-nobody-behind-the-wheel
 https://www.guru3d.com/story/msi-afterburner-and-rtss-will-not-get-you-banned-in-forza-horizon-6-developer-confirms
 https://www.ign.com/articles/star-lord-actor-chris-pratt-outlines-vision-for-guardians-of-the-galaxy-4
@@ -2498,3 +2494,7 @@ https://www.techradar.com/televisions/i-tested-philips-and-lgs-latest-oled-tvs-s
 https://www.tomshardware.com/tech-industry/data-centers/nvidia-servers-that-were-destroyed-in-a-fire-reportedly-turn-up-in-china-in-great-condition-smugglers-may-have-found-a-way-to-bypass-export-controls
 https://www.kitguru.net/tech-news/competitions/matthew-wilson/kitguru-advent-calendar-day-24-win-an-msi-hardware-bundle
 https://www.techradar.com/pro/a-vendor-can-test-its-software-but-it-cannot-test-your-business
+https://www.gamespot.com/articles/fire-emblem-fortunes-weave-changed-how-i-think-about-my-army
+https://www.dexerto.com/gaming/nintendo-fans-convinced-avengers-doomsday-has-exact-same-plot-as-super-smash-bros-brawl-3439151
+https://wccftech.com/gamer-uses-ai-to-develop-custom-firmware-for-gigabyte-oled-that-let-him-disable-static-control-dimming
+https://www.techradar.com/pro/workers-replaced-by-ai-are-being-approached-by-their-former-employers-to-share-their-skills-but-often-at-much-lower-pay
