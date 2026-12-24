@@ -1,5 +1,3 @@
-https://www.eurogamer.net/pragmata-capcom-negative-early-tester-feedback
-https://www.gematsu.com/2026/12/wheelmates-for-ps5-xbox-series-launches-february-17-2027-alongside-dlc-the-attic-trials
 https://www.dexerto.com/roblox/roblox-wont-let-developers-opt-out-of-new-ads-that-could-get-their-games-taken-down-3436864
 https://www.tomshardware.com/software/windows/microsoft-removes-1980s-era-legacy-bios-support-in-windows-11-27h2-moving-to-uefi-only-to-support-modern-boot-protections
 https://www.techpowerup.com/355829/msi-unveils-strike-700-wireless-8k-he-magnetic-gaming-keyboard
@@ -2498,3 +2496,5 @@ https://www.tomshardware.com/3d-printing/pentagon-bans-us-military-from-buying-b
 https://www.techpowerup.com/356103/amds-bulldozer-era-cpus-get-gcc-optimizations-delivering-up-to-6-5x-gains
 https://wccftech.com/while-pc-shipments-in-the-us-fell-drastically-apple-grew-by-9
 https://www.techradar.com/pro/security/digicert-website-hit-in-supply-chain-attack-hackers-use-credit-card-skimmer-to-plant-malicious-code-which-stole-payment-card-data
+https://www.ign.com/articles/will-the-mummy-book-of-the-dead-revive-the-romantic-blockbuster
+https://www.dexerto.com/youtube/pewdiepies-custom-ai-assistant-could-be-hijacked-by-a-single-news-headline-3439197
