@@ -1,6 +1,3 @@
-https://www.techradar.com/transport/hybrid-electric-vehicles/driverless-trucks-are-now-hauling-ikea-furniture-across-texas-kodiaks-semi-starts-regular-219-mile-journey-with-nobody-behind-the-wheel
-https://www.guru3d.com/story/msi-afterburner-and-rtss-will-not-get-you-banned-in-forza-horizon-6-developer-confirms
-https://www.ign.com/articles/star-lord-actor-chris-pratt-outlines-vision-for-guardians-of-the-galaxy-4
 https://www.gamespot.com/articles/the-best-xbox-games-of-2026-according-to-metacritic
 https://www.pcgamer.com/gaming-industry/game-development/xbox-labs-first-project-is-a-faster-pc-app-which-the-company-claims-improves-initial-load-times-by-up-to-60-percent
 https://www.videogameschronicle.com/guide/gta-6-leviathan-sea-monster-roar-easter-egg-walkthrough
@@ -2498,3 +2495,6 @@ https://www.gamespot.com/articles/fire-emblem-fortunes-weave-changed-how-i-think
 https://www.dexerto.com/gaming/nintendo-fans-convinced-avengers-doomsday-has-exact-same-plot-as-super-smash-bros-brawl-3439151
 https://wccftech.com/gamer-uses-ai-to-develop-custom-firmware-for-gigabyte-oled-that-let-him-disable-static-control-dimming
 https://www.techradar.com/pro/workers-replaced-by-ai-are-being-approached-by-their-former-employers-to-share-their-skills-but-often-at-much-lower-pay
+https://www.tomshardware.com/raspberry-pi/open-source-nomodem-turns-an-usd8-wi-fi-radio-into-a-4g-lte-radio-no-modem-or-sim-card-needed-passes-24-of-24-lab-tests
+https://wccftech.com/microsoft-is-now-vibe-coding-windows-11s-built-in-apps-using-claude-to-rebuild-photos-as-a-web-app-instead-of-native-winui
+https://www.techradar.com/pro/why-redeployment-should-come-before-ai-driven-job-cuts
