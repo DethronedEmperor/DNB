@@ -1,4 +1,3 @@
-https://www.gematsu.com/2026/12/chinese-historical-action-rpg-wei-qing-announced-for-pc
 https://www.dexerto.com/roblox/build-a-ball-codes-3436857
 https://www.tomshardware.com/tech-industry/artificial-intelligence/deepseek-trained-its-newest-v4-1-flash-on-huaweis-ascend-950dt-alongside-nvidia-gpus-in-its-own-tests-the-model-now-writes-ascend-kernels-that-run-about-3-57x-faster-than-its-predecessor
 https://www.techpowerup.com/355788/ocypus-unveils-sigma-c50-vertical-microatx-chassis
@@ -2498,3 +2497,4 @@ https://insider-gaming.com/tarkov-arena-expansion-hub-coming
 https://www.techpowerup.com/356109/intels-arc-a380-resurfaces-as-a-single-slot-card-for-compact-pcs
 https://www.techpowerup.com/356110/asus-next-vivobook-s14-could-ditch-the-cooling-fan
 https://www.techradar.com/pro/quote-of-the-day-by-cisco-president-jeetendra-patel-70-percent-of-our-portfolio-will-be-100-percent-written-with-ai-projecting-the-decline-of-manual-software-development
+https://www.techpowerup.com/356111/google-could-be-working-on-its-first-desktop-googlebook
