@@ -1,7 +1,3 @@
-https://www.tomshardware.com/tech-industry/policy/nvidia-suspends-china-shipments-of-ai-chips-permitted-under-us-export-rules-cancels-planned-rtx-pro-5500-servers-move-comes-amid-heightened-scrutiny-on-firms-china-business
-https://www.techpowerup.com/355825/in-win-launches-w21-panoramic-microatx-chassis
-https://wccftech.com/deepseeks-latest-v4-1-flash-ai-model-can-already-run-on-a-single-rtx-3090-hits-27-tokens-per-second-on-an-rtx-5090-thanks-to-open-source-tool
-https://www.kitguru.net/gaming/matthew-wilson/saber-interactive-addresses-kotor-remake-game-pass-confusion
 https://www.techradar.com/televisions/home-theater/logitech-outage-continues-to-brick-harmony-tv-remotes-as-owners-resort-to-software-hacks-to-take-them-offline
 https://www.guru3d.com/story/intel-arrow-lake-sales-reportedly-jump-on-amazon-us-in-november
 https://www.ign.com/articles/samsung-nintendo-switch-2-memory-card-deal-holiday-gift-idea-2026
@@ -2498,3 +2494,7 @@ https://www.techradar.com/phones/7-highest-scoring-phones-tablets-and-accessorie
 https://www.ign.com/articles/best-deals-for-december-24-2026
 https://www.pcgamer.com/games/rpg/path-of-exile-2-review
 https://www.techradar.com/how-to-watch-would-i-lie-to-you-at-christmas-2026-online
+https://www.ign.com/articles/pokemon-winds-and-waves-could-completely-revitalize-the-franchise-in-2027
+https://www.pcgamer.com/games/racing/star-wars-galactic-racer-was-such-a-good-time-it-gave-me-a-blister-on-my-thumb
+https://www.techpowerup.com/356102/windows-11-could-get-native-nvme-support-in-early-2027
+https://www.techradar.com/audio/wireless-bluetooth-speakers/cmf-speaker-m-review
