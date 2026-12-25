@@ -1,5 +1,3 @@
-https://www.guru3d.com/story/asus-ugen-intel-arc-pro-b65-super-32gb-reaches-dach-market-at
-https://www.ign.com/articles/best-deals-for-december-15-2026
 https://www.pcgamer.com/software/ai/openai-claims-its-new-chatgpt-feature-is-better-at-using-your-computer-than-you
 https://insider-gaming.com/watch-dogs-legion-is-set-to-return-with-a-directors-cut-including-new-content
 https://www.rockpapershotgun.com/its-an-opportunity-exodus-devs-archetype-are-sad-about-the-death-of-bioware-but-they-are-hoping-they-can-hold-a-candle-to-the-mass-effect-studio
@@ -2498,3 +2496,5 @@ https://www.tomshardware.com/pc-components/gpus/apparent-factory-blunder-left-pl
 https://www.techradar.com/televisions/i-asked-display-experts-whats-next-for-oled-tvs
 https://www.tomshardware.com/tech-industry/policy/trump-to-sign-sweeping-ai-chip-and-tool-export-bill-despite-economic-warnings-calls-it-unnecessary-as-china-threatens-resolute-countermeasures
 https://www.tomshardware.com/tech-industry/artificial-intelligence/worlds-largest-chip-is-wearing-out-far-faster-than-cerebras-told-investors-lawsuit-alleges-short-seller-pegs-real-lifespan-at-1-5-to-2-5-years-wafer-scale-system-measured-idling-at-80-percent-of-its-rated-power-versus-20-percent-for-nvidia-gpus
+https://www.tomshardware.com/tech-industry/artificial-intelligence/nepal-based-ai-lab-squeezes-a-text-to-speech-model-into-a-single-qr-code-all-2-795-bytes-load-from-the-square-itself-with-no-model-download
+https://www.techradar.com/how-to-watch-the-baddies
