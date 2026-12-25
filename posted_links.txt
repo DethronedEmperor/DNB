@@ -1,6 +1,3 @@
-https://www.tomshardware.com/tech-industry/artificial-intelligence/deepseek-trained-its-newest-v4-1-flash-on-huaweis-ascend-950dt-alongside-nvidia-gpus-in-its-own-tests-the-model-now-writes-ascend-kernels-that-run-about-3-57x-faster-than-its-predecessor
-https://www.techpowerup.com/355788/ocypus-unveils-sigma-c50-vertical-microatx-chassis
-https://wccftech.com/the-elder-scrolls-vi-creation-engine-3-seamless-loading-screens-starfield
 https://www.kitguru.net/components/cooling/james-dawson/deepcool-ak700-vc-cpu-air-cooler-review
 https://www.techradar.com/computing/gpu/asus-says-itll-feature-next-generation-graphics-cards-at-ces-2027-are-we-really-set-to-see-a-new-gpu-from-amd-nvidia-or-even-intel
 https://www.guru3d.com/story/seagate-says-next-year-harddrive-production-is-already-committed
@@ -2498,3 +2495,6 @@ https://www.techpowerup.com/356110/asus-next-vivobook-s14-could-ditch-the-coolin
 https://www.techradar.com/pro/quote-of-the-day-by-cisco-president-jeetendra-patel-70-percent-of-our-portfolio-will-be-100-percent-written-with-ai-projecting-the-decline-of-manual-software-development
 https://www.techpowerup.com/356111/google-could-be-working-on-its-first-desktop-googlebook
 https://www.ign.com/articles/the-russo-brothers-fuel-speculation-after-avengers-doomsday-leaves-much-loved-characters-fates-a-mystery
+https://www.ign.com/articles/avengers-doomsday-directors-have-an-off-screen-explanation-for-doctor-dooms-failed-experiment
+https://www.techpowerup.com/356112/gigabyte-shows-off-the-z990-stealth-duo-x-ice-ahead-of-ces-2027
+https://www.techradar.com/computing/websites-apps/quordle-today-answers-clues-25-december-2026
