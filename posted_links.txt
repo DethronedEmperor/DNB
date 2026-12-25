@@ -1,7 +1,3 @@
-https://www.pcgamer.com/games/the-witcher/lady-gaga-answers-our-witcher-4-questions-we-really-love-the-players
-https://www.rockpapershotgun.com/subnautica-2-is-a-tour-of-familiar-waters-but-its-got-depth-and-mystery-to-spare
-https://www.eurogamer.net/xbox-internal-signals-survey-belonging-leadership-confidence
-https://www.dexerto.com/tv-movies/the-odyssey-star-insists-he-was-joking-about-throwing-real-puppies-off-a-cliff-3436849
 https://www.tomshardware.com/tech-industry/artificial-intelligence/bipartisan-safe-and-trace-bills-target-ai-with-strict-developer-liability-proposals-would-let-the-us-block-open-weight-downloads-and-force-bank-style-id-checks-on-huggingface
 https://www.techpowerup.com/355850/amd-details-security-flaws-behind-radeon-rx-7000-vbios-updates
 https://www.kitguru.net/gaming/joao-silva/nvidia-reflex-2-finally-arrives-promising-up-to-74-lower-latency
@@ -2498,3 +2494,7 @@ https://www.gematsu.com/2026/12/sugar-lies-for-switch-launches-april-28-2027
 https://wccftech.com/wccftech-best-multiplayer-games-of-2026
 https://www.ign.com/articles/hbos-harry-potter-star-daniel-rigby-begged-to-fall-down-the-stairs-as-vernon
 https://www.rockpapershotgun.com/the-rps-selection-box-julians-bonus-games-of-the-year-2026
+https://www.ign.com/articles/harry-potter-hbo-premiere-adds-a-non-canon-scene-director-explains-why
+https://www.pcgamer.com/hardware/storage/ive-learned-its-never-too-late-to-get-weirdly-into-a-nas-and-spend-your-evenings-and-weekends-installing-docker-containers
+https://insider-gaming.com/jason-lucia-cheat-gta-6
+https://www.gematsu.com/2026/12/nintendo-acquires-pux-corporation
