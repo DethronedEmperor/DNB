@@ -1,5 +1,3 @@
-https://www.tomshardware.com/tech-industry/artificial-intelligence/bipartisan-safe-and-trace-bills-target-ai-with-strict-developer-liability-proposals-would-let-the-us-block-open-weight-downloads-and-force-bank-style-id-checks-on-huggingface
-https://www.techpowerup.com/355850/amd-details-security-flaws-behind-radeon-rx-7000-vbios-updates
 https://www.kitguru.net/gaming/joao-silva/nvidia-reflex-2-finally-arrives-promising-up-to-74-lower-latency
 https://www.techradar.com/pro/msi-edgemesa-n-ai-mini-pc-review
 https://www.ign.com/articles/avengers-doomsday-liveblog-counting-down-to-2026s-most-anticipated-movie-review
@@ -2498,3 +2496,5 @@ https://www.ign.com/articles/harry-potter-hbo-premiere-adds-a-non-canon-scene-di
 https://www.pcgamer.com/hardware/storage/ive-learned-its-never-too-late-to-get-weirdly-into-a-nas-and-spend-your-evenings-and-weekends-installing-docker-containers
 https://insider-gaming.com/jason-lucia-cheat-gta-6
 https://www.gematsu.com/2026/12/nintendo-acquires-pux-corporation
+https://www.pcgamer.com/gaming-industry/in-2026-ai-reached-its-no-ethical-consumption-under-capitalism-moment
+https://wccftech.com/indie-dev-showcases-real-time-neural-path-tracing-at-60-fps-on-an-rtx-4070-using-tiny-neural-networks
