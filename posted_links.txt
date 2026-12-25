@@ -1,6 +1,3 @@
-https://www.tomshardware.com/tech-industry/cyber-security/indiana-school-district-closes-for-two-days-after-cyberattack-knocks-out-heating-and-wi-fi-and-another-school-followed-shortly-after
-https://www.techpowerup.com/355819/server-revenue-nearly-doubles-to-a-record-usd-227-6-billion-in-q3-2026
-https://wccftech.com/nvidia-reportedly-halts-shipments-of-four-gpus-to-china-that-arent-subject-to-us-export-controls-after-shocking-modification-videos-surfaced-in-october
 https://www.kitguru.net/peripherals/mouse/joao-silva/endgame-gear-launches-el1-its-first-ergonomic-gaming-mouse
 https://www.techradar.com/ai-platforms-assistants/chatgpt/i-gave-chatgpt-skydive-control-of-my-mac-and-used-photoshop-without-touching-my-keyboard-it-was-as-wild-as-it-sounds
 https://www.guru3d.com/story/asus-ugen-intel-arc-pro-b65-super-32gb-reaches-dach-market-at
@@ -2498,3 +2495,6 @@ https://www.kitguru.net/tech-news/competitions/matthew-wilson/kitguru-advent-cal
 https://www.tomshardware.com/software/windows/microsoft-paywalls-notepads-seven-ai-tools-and-paints-image-creator-plans-start-at-usd9-99-per-month-while-generative-erase-stays-free
 https://www.pcgamer.com/hardware/gaming-laptops/pc-gamer-hardware-awards-the-best-gaming-laptop-of-2026-is-the-razer-blade-16
 https://www.tomshardware.com/software/linux/amd-zen-1-to-zen-4-cpus-to-get-performance-boost-after-67-lines-of-linux-code-deleted-certain-memory-operations-up-to-8-percent-faster-with-no-new-code-added
+https://insider-gaming.com/mandy-naked-gta-6
+https://www.tomshardware.com/pc-components/gpus/apparent-factory-blunder-left-plastic-on-radeon-viis-thermal-pads-for-seven-years-film-printed-with-remove-was-behind-an-intact-amd-warranty-sticker
+https://www.techradar.com/televisions/i-asked-display-experts-whats-next-for-oled-tvs
