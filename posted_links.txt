@@ -1,5 +1,3 @@
-https://www.techpowerup.com/355855/intel-h910-chipset-for-nova-lake-s-shows-up-in-leaked-table
-https://www.techradar.com/pro/t-create-expert-p34f-portable-ssd-review
 https://www.ign.com/articles/hbos-harry-potter-series-could-repeat-one-of-the-films-most-controversial-gimmicks
 https://www.pcgamer.com/software/platforms/steam-replay-returns-to-shame-us-with-the-number-of-hours-we-spent-in-idle-and-incremental-games
 https://www.rockpapershotgun.com/i-hope-crystal-dynamics-just-revealed-lord-of-the-rings-legolas-captures-how-deeply-embarrassing-legolas-is-rather-than-just-reskinning-lara-croft
@@ -2498,3 +2496,5 @@ https://www.techradar.com/gaming/gaming-industry/i-never-thought-id-see-ikea-in-
 https://www.tomshardware.com/3d-printing/3d-printer-running-doom-3-at-30-fps-is-a-different-kind-of-3dbenchy-snapmakers-arm-mali-g52-gpu-powers-built-in-480-x-320-display-quake-iii-and-diablo-also-playable-via-usb-controller
 https://wccftech.com/overclocker-pushes-ryzen-5-3500x-to-4825-mhz-on-asrock-b450-pro4
 https://www.kitguru.net/tech-news/competitions/matthew-wilson/kitguru-advent-calendar-day-26-win-a-huge-be-quiet-hardware-bundle
+https://www.tomshardware.com/video-games/pc-gaming/gta-6-pc-mod-slashes-load-times-by-67-percent-from-38-3-to-12-5-seconds-update-works-on-vodka-and-larp-more-better-launchers-allows-you-to-jump-into-game-in-under-13-seconds
+https://wccftech.com/claude-ai-16-combat-shortcuts-final-fantasy-vii-rebirth-shader-injector-3-0-remasters
