@@ -1,5 +1,3 @@
-https://www.guru3d.com/download/reshade-download
-https://www.guru3d.com/download/aida64-download
 https://wccftech.com/first-amd-ryzen-500-medusa-mini-pc-unveiled-geeko-a10-ultra-next-gen-zen-6-cpu
 https://www.guru3d.com/download/intel-arc-graphics-driver-download-version-30-101-1325
 https://www.eurogamer.net/armored-core-6-steam-player-numbers-boost-prisoners-vigil-reveal
@@ -2498,3 +2496,5 @@ https://www.techradar.com/audio/turntables/i-set-pro-jects-new-vc-e-mini-record-
 https://www.pcgamer.com/hardware/there-were-some-positives-about-pc-hardware-in-2026
 https://www.tomshardware.com/video-games/playstation/jailbroken-ps5-and-ps5-pro-run-windows-11-natively-in-geekbench-7-vulkan-score-of-101-048-rivals-desktop-rtx-4060
 https://www.techradar.com/health-fitness/smartwatches/these-3-major-apple-watch-changes-could-finally-get-me-to-upgrade-in-2027-but-theres-1-change-i-dont-want-to-see
+https://www.tomshardware.com/software/windows/34-year-old-windows-3-1-source-code-leaks-includes-jokes-about-donald-trumps-old-sex-scandals-bill-gates-and-gabe-newell-at-least-two-coders-have-already-shared-os-build-and-booting-guides
+https://www.techradar.com/ai-platforms-assistants/chatgpt/ive-been-using-chatgpt-dots-for-weeks-here-are-9-useful-things-they-could-do-for-you-in-2027
