@@ -1,5 +1,3 @@
-https://www.eurogamer.net/bioshock-4-game-awards-2k-reveal
-https://www.dexerto.com/entertainment/youtube-sued-over-claims-creators-get-less-than-half-of-super-chat-money-3436484
 https://www.tomshardware.com/software/microsoft-office/intrepid-developer-releases-version-of-microsoft-word-1-0-running-entirely-on-a-gpu-shader-late-1980s-word-processor-for-windows-runs-in-any-webgpu-capable-browser
 https://www.techpowerup.com/355791/sapphire-japan-hints-radeon-prices-may-keep-rising-advises-not-to-wait
 https://www.techradar.com/pro/former-pm-tony-blair-says-the-uk-needs-to-build-more-ai-data-centers-as-a-new-national-mission
@@ -2498,3 +2496,5 @@ https://www.techradar.com/vpn/vpn-services/from-budget-vpn-to-quantum-ready-secu
 https://wccftech.com/naughty-dog-intergalactic-the-heretic-prophet-fall-2027
 https://wccftech.com/samsung-displays-premium-monitors-1100hz-5k-panels-head-to-ces-2027
 https://wccftech.com/review/blacklyte-kraken-pro-review-a-kraken-good-seat
+https://www.tomshardware.com/video-games/retro-gaming/dos95-operating-system-runs-vintage-dos-windows-and-mac-applications-natively-on-both-old-and-modern-pcs-custom-kernel-and-operating-system-comes-with-built-in-wine-and-executer-2000-needs-only-a-486dx2-and-32-mb-of-ram
+https://www.techradar.com/audio/dacs/if-your-new-years-resolution-was-to-get-better-music-from-your-laptop-a-new-affordable-headphone-amp-comes-at-the-perfect-time
