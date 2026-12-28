@@ -1,5 +1,3 @@
-https://insider-gaming.com/roblox-rivals-joins-the-esports-nations-cup-2027
-https://www.dexerto.com/youtube/ishowspeed-reveals-japanese-bullet-train-inspired-shoes-theyre-selling-out-fast-3437255
 https://www.tomshardware.com/pc-components/dram/apple-to-procure-american-made-memory-from-micron-starting-in-2028-and-beyond-2030-companies-announce-usd8-5-billion-deal
 https://www.techpowerup.com/355871/nvidia-rtx-3070-ti-re-release-rumors-tip-limited-availability-and-pricing-below-rtx-5060-ti
 https://wccftech.com/china-can-make-only-2-6-million-of-its-advanced-n2-chips-a-year-against-4-2-million-in-demand-leaving-a-1-6-million-shortfall-says-report
@@ -2498,3 +2496,5 @@ https://wccftech.com/nvidia-2t-parameter-nemotron-model-2027-launch
 https://www.tomshardware.com/pc-components/dram/sk-hynix-starts-hbm4e-mass-production-months-ahead-of-samsungs-reported-march-target-32gb-stacks-use-eight-dram-dies-instead-of-12-as-ai-chipmakers-chase-supply
 https://www.tomshardware.com/tech-industry/big-tech/singapore-charges-former-nvidia-customer-megaspeed-over-usd162-million-ai-server-smuggling-conspiracy-embattled-firm-faces-fines-up-to-twice-the-alleged-fraud-proceeds
 https://overclock3d.net/news/gpu-displays/asus-distances-itself-from-next-generation-graphics-card-announcement
+https://www.tomshardware.com/tech-industry/manufacturing/mexicos-ai-server-exports-surpass-vehicles-for-the-first-time-as-us-shipments-surge-over-30-percent-exports-to-us-hit-record-highs-as-mexico-doubles-down-on-server-assembly
+https://wccftech.com/anthropics-claude-desktop-caught-probing-pcs-with-hidden-device-check-module-153-system-queries-uncovered-before-company-pulls-the-plug
