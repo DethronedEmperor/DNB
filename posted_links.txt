@@ -1,6 +1,3 @@
-https://www.dexerto.com/food/taco-bell-grubhub-unveil-heated-doormat-to-keep-food-deliveries-warm-3437313
-https://www.tomshardware.com/tech-industry/nvidia-shield-2-running-android-16-with-4gb-of-ram-leaked-in-open-source-youtube-code-github-commit-suggests-developers-are-already-testing-the-product
-https://www.techpowerup.com/355877/squadron-42-sets-course-for-june-30-2027-release
 https://www.kitguru.net/peripherals/keyboards/joao-silva/msi-introduces-new-strike-700-magnetic-gaming-keyboard
 https://www.techradar.com/gaming/i-had-started-imagining-what-it-would-be-like-to-fail-the-division-2-echoes-of-central-park-composer-says-he-was-genuinely-intimidated-by-the-prospect-of-writing-the-opening-and-closing-missions-as-they-felt-particularly-important-to-me
 https://www.guru3d.com/story/geekom-geekbook-g16-mega-packs-amd-unified-memory-and-140w-performance-mode
@@ -2498,3 +2495,6 @@ https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-dis
 https://www.techradar.com/health-fitness/bye-bye-smartwatch-researchers-have-created-a-tracker-which-can-monitor-muscle-movements-and-it-could-clip-to-your-sportswear-instead-of-needing-a-fitness-tracker
 https://www.dexerto.com/gta/gta-6-players-think-airbnb-feature-was-scrapped-after-finding-clues-3439606
 https://www.techradar.com/pro/security/rogers-tv-and-internet-customers-affected-by-major-data-breach
+https://www.tomshardware.com/video-games/nintendo/unreleased-nintendo-switch-2-homebrew-said-to-put-pc-games-on-the-console-ounce86-runs-linux-with-windows-and-x86-translation-layers-to-play-various-3d-titles-smoothly
+https://www.techpowerup.com/356194/ada-lovelace-unlocked-modders-enable-disabled-cuda-cores-on-nvidia-geforce-rtx-40-series
+https://www.techradar.com/tech/im-a-huge-board-games-fan-here-are-the-10-best-ones-to-help-you-survive-january-2027
