@@ -1,8 +1,3 @@
-https://www.gematsu.com/2026/12/squadron-42-launches-june-30-2027
-https://www.tomshardware.com/pc-components/gpus/two-stolen-trailers-containing-usd200-million-in-nvidia-chips-recovered-in-california-police-say-investigation-is-ongoing-two-arrested-after-tractor-trailer-reported-on-freeway-pulled-over
-https://www.techpowerup.com/355872/kioxia-develops-eg8-series-pcie-5-0-client-ssds-featuring-bics-flash-generation-8-qlc-flash-memory
-https://www.kitguru.net/gaming/matthew-wilson/ubisoft-appoints-new-boss-for-prince-of-persia-and-rayman
-https://www.techradar.com/computing/cyber-security/hargreaves-lansdown-breach-data-leak-story-not-to-be-ignored
 https://www.guru3d.com/story/amd-radeon-vbios-security-flaws-leave-rx-5000-and-rx-6000-owners-without-fixes
 https://www.gamespot.com/articles/star-wars-kotor-remake-trailer-almost-got-pulled-from-the-game-awards-report-says
 https://www.pcgamer.com/games/sim/squadron-42-star-citizens-singleplayer-campaign-is-finally-set-to-launch-in-june-2027-15-years-after-it-was-announced
@@ -2498,3 +2493,8 @@ https://www.videogameschronicle.com/features/final-fantasy-7-revelation-2027
 https://insider-gaming.com/best-sports-racing-2026
 https://www.tomshardware.com/pc-components/cpus/early-uk-listings-peg-intels-144mb-cache-nova-lake-bfc-cpus-at-usd500-to-usd713-core-ultra-9-4970k-and-core-ultra-7-4870k-hint-at-higher-prices
 https://www.techradar.com/pro/ai-is-now-a-big-part-of-layoffs-these-were-the-countries-hit-hardest-by-tech-layoffs-in-2026
+https://www.pcgamer.com/hardware/gaming-monitors/pc-gamer-hardware-awards-the-best-gaming-monitor-of-2026-is-the-alienware-aw3426dw
+https://www.gematsu.com/2026/12/the-awakener-battle-tendency-now-available-for-ps5
+https://www.tomshardware.com/tech-industry/semiconductors/nvidia-ai-chips-set-to-account-for-up-to-9-percent-of-all-total-euv-capacity-by-q2-2027-with-more-than-half-dedicated-to-memory-production-report-claims-hbm-production-comes-into-focus-as-ai-demand-continues-to-swell
+https://wccftech.com/metroid-prime-4-beyond-gets-a-new-native-pc-port-with-amd-fsr-4-uncapped-fps-and-ultrawide-support
+https://www.techradar.com/computing/virtual-reality-augmented-reality/2027-could-be-the-wildest-tech-year-ever-and-i-just-hope-we-survive-it
