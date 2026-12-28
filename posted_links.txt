@@ -1,6 +1,3 @@
-https://www.tomshardware.com/tech-industry/manufacturing/mexico-exports-feed-us-ai-data-center-boom-27-percent-of-the-companys-exports-are-now-electronics-including-servers-country-just-behind-taiwan-for-us-server-exports
-https://www.techpowerup.com/355874/umc-and-silicon-box-collaborate-to-advance-panel-level-packaging-solution
-https://wccftech.com/intel-core-ultra-5-4650kf-posts-17-higher-multi-core-score-in-geekbench-7-but-single-core-drops-30
 https://www.kitguru.net/gaming/matthew-wilson/ubisoft-reportedly-preparing-watch-dogs-legion-comeback
 https://www.techradar.com/pro/ais-next-chapter-depends-on-where-it-runs
 https://www.pcgamer.com/gaming-industry/ea-is-merging-with-saudi-arabias-savvy-games-group-to-create-savvy-entertainment
@@ -2498,3 +2495,6 @@ https://www.dexerto.com/gaming/doja-cat-apologizes-after-wrongly-accusing-square
 https://www.tomshardware.com/tech-industry/taiwan-pulls-47-rooftop-satellite-antennas-over-china-missile-fears-stations-were-within-20-kilometers-of-about-70-military-bases
 https://wccftech.com/intel-arc-pro-b70-jumps-from-79-99-to-95-57-fps-in-hitman-3-at-4k
 https://www.techradar.com/audio/apple-music/apple-musics-free-tier-is-getting-a-new-years-boost-thatll-make-it-a-must-use-for-your-nye-parties-as-you-welcome-in-2027
+https://www.eurogamer.net/playstation-uk-ps5-box-throw-away-returns-policy
+https://www.tomshardware.com/monitors/samsung-preps-first-1-100-hz-qd-oled-panel-for-ces-2027-new-lineup-also-includes-5k-and-ultrawide-displays
+https://wccftech.com/nvidia-2t-parameter-nemotron-model-2027-launch
