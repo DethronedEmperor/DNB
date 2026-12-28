@@ -1,9 +1,3 @@
-https://overclock3d.net/news/software/stranger-than-heaven-calls-for-an-rtx-4070-for-native-1080p-60-fps-pc-gameplay
-https://www.ign.com/articles/bioware-canadian-government-interest-died-down
-https://www.gamespot.com/videos/dokev-2026-development-update-gameplay-trailer
-https://www.techpowerup.com/355873/micron-and-apple-expand-partnership-with-american-made-memory
-https://wccftech.com/amd-brings-fsr-4-1-2-to-unity-with-new-open-source-plugin-supporting-radeon-rx-6000-rx-7000-rx-9000-gpus-and-gaming-handhelds
-https://www.techradar.com/pro/security/nemesiis-attacks-hit-trend-micro-security-firm-admits-japanese-operation-was-affected-in-widespread-attack
 https://www.ign.com/articles/where-to-buy-pokemon-cards
 https://www.pcgamer.com/games/mmo/matthew-mercer-says-his-first-role-in-warframe-was-the-result-of-a-long-social-dance-between-himself-and-creative-director-rebecca-ford
 https://www.gematsu.com/2026/12/revamp-adds-ps5-switch-2-and-switch-versions
@@ -2498,3 +2492,9 @@ https://www.tomshardware.com/software/windows/microsoft-says-no-ai-went-into-its
 https://www.techpowerup.com/356188/sk-hynix-explores-3d-dram-stacked-directly-on-compute-dies-as-hbm-successor
 https://wccftech.com/elon-musk-spacex-grok-4-8-artificial-analysis-score-60
 https://www.techradar.com/pro/security/coinbase-confirms-attackers-hacked-its-systems-on-christmas-day
+https://insider-gaming.com/mutated-strawberry-gta-6
+https://www.eurogamer.net/pokemon-winds-waves-development-going-strong-gameplay-leak
+https://www.tomshardware.com/tech-industry/data-centers/us-data-center-permits-jumped-83-percent-to-2-080-in-2026-tracker-says-nearly-half-were-in-virginia-where-the-busiest-county-has-paused-votes-on-new-projects
+https://wccftech.com/phantom-blade-zero-modder-unapologetically-claude-codex-roguelike-tower-mod
+https://www.kitguru.net/tech-news/mustafa-mahmoud/insiders-claim-intergalactic-the-heretic-prophet-is-targeting-a-fall-2027-release-window
+https://www.techradar.com/computing/websites-apps/how-to-degoogle-in-2027-ive-tried-4-tools-to-replace-everything-from-gmail-to-google-maps
