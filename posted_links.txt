@@ -1,7 +1,3 @@
-https://www.ign.com/articles/best-cordless-electric-air-duster-deal-december-2026
-https://www.gamespot.com/articles/the-real-reason-out-of-touch-corporate-leaders-think-ai-can-make-gta-6
-https://www.techpowerup.com/355893/lenovo-legion-7n-leaked-as-new-rtx-spark-gaming-laptop
-https://www.ign.com/articles/roller-blade-style-gaming-chair-caster-wheels-deal-december-2026
 https://www.gematsu.com/2026/12/sunsoft-is-back-retro-game-selection-3-announced-for-ps5-switch-and-pc
 https://www.ign.com/articles/the-ea-of-movies-marvel-fans-arent-happy-with-avengers-doomsdays-exclusive-infinity-vision-post-credits-scene
 https://www.techpowerup.com/355895/path-of-exile-2-free-to-play-launch-draws-in-nearly-1-million-players
@@ -2498,3 +2494,7 @@ https://overclock3d.net/news/systems/asrock-will-showcase-a-steamos-powered-gami
 https://www.ign.com/articles/gta-6-cal-actor-delete-mocap-selfie-rockstar
 https://wccftech.com/final-fantasy-vii-rebirth-path-tracing-mod-pitch-dark-nights-heavy-rain
 https://www.kitguru.net/gaming/mustafa-mahmoud/playstation-privacy-policy-update-now-allows-sony-to-use-your-data-to-train-ai
+https://www.ign.com/articles/avengers-doomsday-scrolling-could-you-really-crash-one-universe-into-another
+https://www.tomshardware.com/software/programming/gpu-accelerated-c-compiler-produces-a-linux-kernel-49x-faster-than-an-epyc-cpu-with-only-an-rtx-3090-experimental-effort-yields-impressive-results-but-currently-produces-in-slower-binaries
+https://wccftech.com/square-enix-final-fantasy-tactics-the-ivalice-chronicles-new-content-2027
+https://www.techradar.com/audio/earbuds-airpods/airpods-pro-3-using-up-loads-of-your-phone-storage-youre-not-alone-users-are-reporting-a-nasty-update-bug
