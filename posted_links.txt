@@ -1,5 +1,3 @@
-https://www.pcgamer.com/games/mmo/runescape-now-has-an-official-launcher-for-linux-the-best-and-coolest-pc-gaming-operating-system
-https://www.videogameschronicle.com/features/overcooked-creators-next-delightful-co-op-game-stage-fright-feels-like-their-next-surprise-hit
 https://www.gematsu.com/2026/12/disgaea-7-vows-of-the-virtueless-dlc-even-more-bonus-stories-and-ultimate-edition-announced
 https://www.dexerto.com/fortnite/all-fortnite-winterfest-2026-cabin-presents-rewards-3437690
 https://www.tomshardware.com/tech-industry/semiconductors/foxconn-fires-subsidiary-employees-for-stealing-nvidia-b200-gpus-ingrasys-workers-accused-of-lifting-hundreds-of-chips-and-selling-them-in-china
@@ -2498,3 +2496,5 @@ https://www.ign.com/articles/dave-filoni-insists-returning-to-clone-wars-and-reb
 https://www.pcgamer.com/games/action/playing-james-bond-in-a-videogame-felt-the-closest-thing-to-theater-says-007-first-light-lead-patrick-gibson
 https://www.techpowerup.com/356240/asus-wants-239-older-laptop-models-retired-over-unpatched-security-vulnerability
 https://www.techradar.com/pro/chinese-ram-maker-has-betamax-moment-as-it-chooses-to-introduce-rival-incompatible-memory-format-to-lpcamm-lpddr
+https://www.techpowerup.com/356239/intels-optional-telemetry-software-reportedly-writes-up-to-11-5-gb-to-ssds-per-day
+https://www.techradar.com/science/robotics/from-h-e-r-b-i-e-to-olaf-disneys-robots-had-a-breakthrough-year-in-2026-and-a-new-patent-hints-at-whats-next
