@@ -1,5 +1,3 @@
-https://www.tomshardware.com/software/cloud-storage/worlds-largest-open-library-goes-offline-unexpectedly-servers-hit-by-mystery-enforcement-action-annas-archive-backed-up-by-volunteers-exploring-options-for-long-term-preservation
-https://wccftech.com/mysterious-amd-zen-6-22-core-engineering-sample-benchmarked-on-geekbench
 https://www.kitguru.net/tech-news/mustafa-mahmoud/pragmata-surpasses-3-million-total-copies-sold
 https://www.techradar.com/vpn/vpn-privacy-security/we-are-leaving-canada-windscribe-to-relocate-to-protect-users-privacy-after-bill-c-22-becomes-law
 https://www.guru3d.com/story/lg-ultragear-evo-gx9-oled-splits-a-45inch-5k2k-gaming-screen-into-two-desktops
@@ -2498,3 +2496,5 @@ https://wccftech.com/a-33x-efficiency-gain-without-nvidias-cuda-chokehold-a-new-
 https://www.techradar.com/pro/security/ivanti-forced-to-take-down-itsm-cloud-environments-after-microsoft-flags-attackers-using-artex-hacks
 https://www.ign.com/articles/tcl-qm8l-sqd-mini-led-tv-deal-december-2026
 https://www.techpowerup.com/356234/meletrix-announces-zoom80-as-new-auminium-keyboard-case-for-wooting-80he-pcb-and-flux80
+https://www.ign.com/articles/apple-watch-deal-december-2026
+https://www.tomshardware.com/tech-industry/data-centers/elon-musk-denies-that-spacexsi-gets-discounts-from-nvidia-on-ai-hardware-were-paying-the-same-price-as-everyone-else-says-ceo-but-doesnt-address-other-possible-perks
