@@ -1,5 +1,3 @@
-https://www.gematsu.com/2026/12/toxic-crusaders-launches-april-1-2027
-https://www.dexerto.com/tv-movies/avengers-doomsday-director-tells-fans-to-form-your-opinons-amid-record-low-review-scores-3437686
 https://www.tomshardware.com/tech-industry/semiconductors/samsung-expands-taylor-texas-site-to-five-fabs-in-up-to-usd133-billion-plan-adds-2nm-and-below-logic-hbm-base-dies-and-packaging-support
 https://wccftech.com/new-nvidia-telemetry-reducer-utility-aims-to-curb-excessive-ssd-writes-without-uninstalling-nvidia-app-or-reinstalling-gpu-drivers
 https://www.kitguru.net/tech-news/mustafa-mahmoud/detroit-become-human-has-officially-sold-over-20-million-copies
@@ -2498,3 +2496,5 @@ https://www.kitguru.net/gaming/matthew-wilson/brotatos-steam-workshop-suspended-
 https://www.pcgamer.com/software/ai/sony-updates-playstation-privacy-policy-allowing-it-to-develop-and-train-ai-on-users-data-with-no-way-to-opt-out
 https://www.dexerto.com/tiktok/tiktok-psychic-accused-of-scamming-woman-out-of-88k-to-cleanse-spirits-only-lured-by-money-3440056
 https://www.techradar.com/entertainment/football/watch-benfica-vs-sporting-primeira-liga-2026-27-free
+https://wccftech.com/gears-of-war-judgment-native-pc-port-path-tracing-frame-generation
+https://www.techradar.com/pro/i-sometimes-catch-myself-wondering-whether-any-of-this-will-actually-leave-people-better-off-microsoft-ceo-satya-nadella-admits-he-has-major-concerns-about-ai-in-the-future
