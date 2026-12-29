@@ -1,5 +1,3 @@
-https://www.gematsu.com/2026/12/sunsoft-is-back-retro-game-selection-3-announced-for-ps5-switch-and-pc
-https://www.ign.com/articles/the-ea-of-movies-marvel-fans-arent-happy-with-avengers-doomsdays-exclusive-infinity-vision-post-credits-scene
 https://www.techpowerup.com/355895/path-of-exile-2-free-to-play-launch-draws-in-nearly-1-million-players
 https://wccftech.com/msi-mpg-oled-322urdx36-penta-tandem-qd-oled-4k-360hz-1080p-680hz
 https://www.techradar.com/home/coffee-machines/the-breville-barista-touch-impress-is-all-the-coffee-machine-any-australian-could-need-and-its-now-down-aud830
@@ -2498,3 +2496,5 @@ https://www.ign.com/articles/avengers-doomsday-scrolling-could-you-really-crash-
 https://www.tomshardware.com/software/programming/gpu-accelerated-c-compiler-produces-a-linux-kernel-49x-faster-than-an-epyc-cpu-with-only-an-rtx-3090-experimental-effort-yields-impressive-results-but-currently-produces-in-slower-binaries
 https://wccftech.com/square-enix-final-fantasy-tactics-the-ivalice-chronicles-new-content-2027
 https://www.techradar.com/audio/earbuds-airpods/airpods-pro-3-using-up-loads-of-your-phone-storage-youre-not-alone-users-are-reporting-a-nasty-update-bug
+https://www.dexerto.com/gaming/playstation-announces-policy-change-to-train-ai-with-your-personal-info-3439877
+https://www.techradar.com/pro/nearly-half-of-workers-have-been-forced-to-take-on-former-colleagues-duties-after-ai-linked-layoffs
