@@ -1,8 +1,3 @@
-https://www.techradar.com/transport/self-driving-vehicles/tesla-cybercabs-cause-chaos-as-one-drives-onto-miami-beachwalk-and-another-crashes-into-a-texas-highway-guardrail
-https://www.gamespot.com/articles/marathon-is-getting-a-free-version-which-seems-like-a-pretty-good-idea
-https://www.pcgamer.com/games/fps/overwatchs-ranked-6v6-role-queue-is-proving-to-be-a-popular-addition-as-aaron-keller-reveals-that-around-15-percent-of-all-play-hours-in-overwatch-are-now-within-this-mode
-https://www.videogameschronicle.com/news/mega-man-has-a-new-voice-actor-as-capcom-confirms-dual-override-cast
-https://www.gematsu.com/2026/12/storybook-series-the-liar-princess-the-cruel-king-announced-for-ps5-switch-2-and-switch
 https://www.tomshardware.com/pc-components/gpus/usd80-medical-imaging-gpu-converted-into-a-gaming-card-with-8gb-of-vram-runs-fortnite-at-75-fps-runs-games-on-windows-11-thanks-to-unofficial-radeon-id-driver-packager
 https://www.techradar.com/phones/iphone/psa-its-your-last-chance-to-submit-a-claim-in-apples-usd250-million-iphone-ai-lawsuit
 https://overclock3d.net/news/software/company-of-heroes-definitive-edition-now-has-an-official-release-date
@@ -2498,3 +2493,8 @@ https://www.dexerto.com/gaming/hololive-reveals-chaotic-simulator-where-vtubers-
 https://www.techpowerup.com/356229/intel-explorer-island-data-center-gpu-reportedly-jumps-to-xe5-could-arrive-in-2028
 https://www.kitguru.net/gaming/matthew-wilson/persona-and-metaphor-refantazio-director-is-working-on-a-new-rpg
 https://www.techradar.com/phones/the-ram-crisis-could-make-last-years-flagship-phones-the-best-value-buys-in-2027-heres-why-the-iphone-17-pro-pixel-10-and-more-are-still-worth-considering
+https://www.ign.com/articles/marbles-on-stream-dev-defiant-in-the-face-of-ai-backlash
+https://www.dexerto.com/twitch/twitch-streamers-rake-in-thousands-from-24-7-reruns-dubbed-free-money-3440050
+https://www.kitguru.net/components/graphic-cards/joao-silva/modders-unlock-disabled-cuda-cores-on-nvidia-rtx-40-gpus
+https://www.techradar.com/ai-platforms-assistants/chatgpt-was-supposed-to-make-my-life-easier-but-ive-realized-im-relying-on-it-too-much-here-are-5-things-ill-stop-asking-it-in-2027
+https://overclock3d.net/news/storage/windows-11-is-getting-a-free-ssd-boost-in-2027-with-native-nvme-support
