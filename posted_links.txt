@@ -1,5 +1,3 @@
-https://www.tomshardware.com/tech-industry/semiconductors/samsung-expands-taylor-texas-site-to-five-fabs-in-up-to-usd133-billion-plan-adds-2nm-and-below-logic-hbm-base-dies-and-packaging-support
-https://wccftech.com/new-nvidia-telemetry-reducer-utility-aims-to-curb-excessive-ssd-writes-without-uninstalling-nvidia-app-or-reinstalling-gpu-drivers
 https://www.kitguru.net/tech-news/mustafa-mahmoud/detroit-become-human-has-officially-sold-over-20-million-copies
 https://www.techradar.com/pro/security/hostelworld-warns-users-a-data-breach-may-have-exposed-guest-booking-details
 https://insider-gaming.com/project-blender-2026-phase-3-schedule-format-and-teams
@@ -2498,3 +2496,5 @@ https://www.dexerto.com/tiktok/tiktok-psychic-accused-of-scamming-woman-out-of-8
 https://www.techradar.com/entertainment/football/watch-benfica-vs-sporting-primeira-liga-2026-27-free
 https://wccftech.com/gears-of-war-judgment-native-pc-port-path-tracing-frame-generation
 https://www.techradar.com/pro/i-sometimes-catch-myself-wondering-whether-any-of-this-will-actually-leave-people-better-off-microsoft-ceo-satya-nadella-admits-he-has-major-concerns-about-ai-in-the-future
+https://www.techpowerup.com/356230/roblox-games-exposed-players-to-alleged-rce-vulnerability
+https://www.techradar.com/vehicle-tech/hybrid-electric-vehicles/im-an-ev-expert-and-these-are-the-surprising-reasons-why-rivian-r2-might-be-a-better-pick-than-tesla
