@@ -1,7 +1,3 @@
-https://wccftech.com/leaked-lenovo-legion-7n-is-reportedly-the-companys-first-nvidia-rtx-spark-based-gaming-laptop
-https://wccftech.com/pif-moves-ea-into-savvy-entertainment-55-billion-buyout
-https://www.guru3d.com/story/intel-nova-lakes-die-image-reveals-bfc-cache-layout
-https://www.guru3d.com/story/asus-details-rog-strix-oled-xg259qdpg-ace-with-560hz-tandem-rgb-qdoled-panel
 https://www.techpowerup.com/355900/lg-to-unveil-brightest-ultragear-5k2k-oled-gaming-monitor-yet-with-an-ai-sidekick-at-ces-2027
 https://wccftech.com/mega-man-dual-override-release-date-april-23-2027-playable-proto-man
 https://www.guru3d.com/story/hdmi-protection-research-identifies-303-monitors-across-31-brands-in-hdcp-security-investigation
@@ -2498,3 +2494,7 @@ https://www.techradar.com/audio/earbuds-airpods/samsungs-upcoming-headphones-cou
 https://www.ign.com/articles/pokemon-winds-and-waves-gameplay-leak-controversy
 https://www.tomshardware.com/pc-components/asus-acer-and-msi-inventories-rocket-as-they-seek-to-protect-themselves-from-price-rises-but-consumers-are-losing-interest-in-their-pricey-pcs
 https://www.techradar.com/cameras/drones/the-fcc-is-now-banning-drones-and-cameras-it-identifies-as-rebranded-dji-gadgets-in-the-us-including-devices-that-have-already-gone-on-sale
+https://www.ign.com/articles/astartes-2-was-the-most-anticipated-warhammer-40000-animation-of-all-time-so-why-did-it-fall-so-flat
+https://www.tomshardware.com/pc-components/gpus/free-tool-unlocks-disabled-cuda-cores-on-rtx-40-series-gpus-without-a-vbios-flash-rtx-4080-hits-rtx-4080-super-core-count-while-rtx-4050-laptop-gains-20-percent-more-cores
+https://www.techpowerup.com/356217/moore-threads-announces-mtt-s180-gaming-gpu-with-96-gb-of-video-memory
+https://wccftech.com/killzone-3-native-pc-port-120-fps-hdr-ultrawide
