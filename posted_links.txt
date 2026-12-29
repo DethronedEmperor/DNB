@@ -1,6 +1,3 @@
-https://www.guru3d.com/story/amd-adrenalin-26121-whql-adds-directx-compute-graph-compiler-support-and-radeon-game-fixes
-https://www.dexerto.com/sports/nuggets-trade-struggling-aaron-gordon-to-clippers-for-rui-hachimura-kris-dunn-and-derrick-jones-jr-3437568
-https://www.videogameschronicle.com/news/exclusive-heres-pokemons-next-tcg-card-from-fist-of-the-north-star-co-creator
 https://www.eurogamer.net/vampire-survivors-final-update-expansion-details
 https://www.dexerto.com/entertainment/amazon-launches-gift-cards-featuring-custom-ai-generated-arnold-schwarzenegger-videos-3437555
 https://wccftech.com/riot-vp-hasan-colakoglu-3-4-games-mmo-furiously
@@ -2498,3 +2495,6 @@ https://www.tomshardware.com/pc-components/dram/researchers-stand-48-dram-dies-o
 https://www.techpowerup.com/356216/lg-electronics-to-unveil-lg-gram-pro-lineup-led-by-17-inch-aerominum-laptop-at-ces-2027
 https://wccftech.com/enable-resizable-bar-rtx-20-gtx-16-without-bios-flash
 https://www.techradar.com/pro/security/citrix-confirms-hackers-hit-its-endpoint-management-service-stole-sensitive-data-including-credentials-and-api-keys
+https://www.tomshardware.com/tech-industry/cryptomining/china-plans-to-ban-bitcoin-mining-hardware-production-sales-and-storage-worlds-three-largest-bitcoin-miner-suppliers-may-have-to-shift-more-output-overseas
+https://www.techradar.com/pro/space-is-not-an-environment-in-which-we-can-afford-to-have-robots-learning-through-trial-and-error-saturn-dynamics-ceo-tells-us-why-europe-will-win-the-space-race-with-robots-not-rockets
+https://overclock3d.net/news/gpu-displays/modders-unlock-disabled-cuda-cores-on-nvidia-geforce-rtx-40-series-gpus
