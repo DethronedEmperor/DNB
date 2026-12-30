@@ -1,7 +1,3 @@
-https://www.techpowerup.com/355920/modder-gets-nvidia-frame-warp-running-alongside-6x-multi-frame-generation
-https://www.techradar.com/pro/nvidia-will-halt-gpu-sales-to-some-regional-cloud-providers-as-jensen-huang-says-chipmaker-will-instead-provide-integrated-computer-systems
-https://www.ign.com/articles/avengers-doomsday-who-died-every-death
-https://www.gematsu.com/2026/12/bounty-sisters-2-announced
 https://www.techradar.com/computing/mice/razer-deathadder-v4-pro-carbon-fiber-edition-review
 https://www.ign.com/articles/acer-nitro-rtx-5070-prebuilt-gaming-pc-deal-december-2026
 https://www.gematsu.com/2026/12/touhou-project-fighting-game-touhou-niku-danmaku-announced-for-pc
@@ -2498,3 +2494,7 @@ https://www.techradar.com/how-to-watch-the-secret-genius-of-the-traitors-online
 https://www.techpowerup.com/356268/indies-and-old-games-continued-to-be-the-steam-decks-most-popular-games-in-2026
 https://wccftech.com/intel-16-core-ultra-9-4950h-cpu-surfaces-on-geekbench
 https://www.kitguru.net/peripherals/monitors/joao-silva/samsung-unveils-2027-odyssey-gaming-monitors-with-refresh-rates-up-to-720hz
+https://www.dexerto.com/entertainment/school-principal-suspended-for-performing-exorcism-on-possessed-student-3440364
+https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-is-destroying-the-job-market-in-the-uk-a-recruitment-firm-reports-a-near-80-drop-in-jobs-for-graduates-and-programming-roles-are-among-the-most-impacted
+https://www.techpowerup.com/356270/sony-ps6-apus-spotted-in-recent-rdna-5-drivers-suggest-hardware-testing-well-underway
+https://www.techradar.com/pro/china-wants-to-ban-all-bitcoin-mining-hardware-production-and-sales-which-could-be-huge-news-for-some-of-the-worlds-biggest-builders
