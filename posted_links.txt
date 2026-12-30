@@ -1,5 +1,3 @@
-https://www.techradar.com/pro/gigabytes-geforce-rtx-5090-graphics-card-gets-a-price-cut-and-comes-bundled-with-a-free-gigabyte-x870-aorus-elite-wifi7-motherboard-worth-usd250
-https://www.ign.com/articles/tabletop-simulator-controversy-review-bombing-ai-allegations
 https://www.gamespot.com/articles/clutch-wants-to-be-forza-horizon-meets-fast-and-the-furious
 https://www.pcgamer.com/movies-tv/matthew-mercers-very-proud-of-how-brennan-lee-mulligan-has-taken-to-critical-roles-dungeon-master-seat-hes-killing-it
 https://insider-gaming.com/clair-obscur-the-grand-finale-concert-gets-another-date
@@ -2498,3 +2496,5 @@ https://www.techradar.com/energy/energy-saving/dont-ignore-your-solar-panels-thi
 https://www.ign.com/articles/everything-we-know-about-alex-garlands-elden-ring-movie-and-our-burning-questions
 https://www.tomshardware.com/tech-industry/data-centers/residents-of-virginia-suburb-sue-vantage-data-centers-for-noisy-gas-turbines-plaintiffs-invoke-federal-rico-laws-claim-pattern-of-deception
 https://overclock3d.net/news/gpu-displays/moore-threads-mtt-s180-gpu-benchmark-leaks-have-chinese-gpus-caught-up
+https://wccftech.com/final-fantasy-tactics-advance-square-enix-unofficial-hd-2d-overhaul
+https://www.techradar.com/pro/security/google-says-hackers-stole-code-from-two-key-gemini-models-over-christmas-but-it-says-there-is-no-signs-of-model-tampering-and-user-and-customer-data-remains-safe
