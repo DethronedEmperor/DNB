@@ -1,7 +1,3 @@
-https://www.techradar.com/energy/wind-power/two-new-british-wind-farms-come-online-with-enough-energy-for-4-6m-homes-as-one-provider-laments-the-massive-bottleneck-holding-things-back
-https://insider-gaming.com/the-game-awards-2026-is-the-most-watched-in-history
-https://www.techradar.com/audio/spotify/finally-a-music-feature-that-isnt-ai-spotifys-local-files-upgrade-is-a-great-new-perk-and-a-key-reason-to-stick-with-streaming-in-2027
-https://www.gamespot.com/videos/first-person-fighter-jet-gameplay-in-gta-6
 https://www.pcgamer.com/games/steam-winter-sale-2026-live
 https://www.techpowerup.com/355908/micron-to-invest-usd-25-billion-in-marcy-new-york-for-its-first-u-s-advanced-packaging-site-for-high-bandwidth-memory
 https://www.techradar.com/entertainment/tv-shows/how-to-watch-the-good-ship-murder-season-4
@@ -2498,3 +2494,7 @@ https://www.techpowerup.com/356257/frore-systems-unveils-airjet-mini-g3-unleashi
 https://www.tomshardware.com/pc-components/liquid-cooling/broadcoms-upcoming-ai-chip-packages-to-consume-3-000w-ai-xpus-pack-6-000-mm2-of-stacked-silicon-and-12-hbm-stacks-frores-multistage-liquidjet-coldplates-step-in-to-cool-extreme-hotspots
 https://www.techradar.com/audio/spotify/like-nails-on-a-chalkboard-the-biggest-ai-artists-on-spotify-have-lost-two-thirds-of-their-listeners-in-the-last-6-months
 https://www.techpowerup.com/356259/asrock-launches-osd-pilot-for-intuitive-monitor-control-on-windows-pcs
+https://www.ign.com/articles/relationship-level-patch-gta-6
+https://insider-gaming.com/stalker-2-dlc-trailer-uploaded-gsc-game-world
+https://www.tomshardware.com/pc-components/gpus/free-tool-gives-nvidia-rtx-20-series-and-16-series-cards-the-resizable-bar-support-nvidia-never-did-rtx-2070-owner-reports-17-percent-higher-fps-in-dead-space-remake-after-driver-tweaks
+https://www.techpowerup.com/356260/d-link-introduces-dap-e7240-wi-fi-7-access-point-for-high-density-business-networks
