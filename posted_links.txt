@@ -1,5 +1,3 @@
-https://www.dexerto.com/entertainment/airline-loses-six-year-legal-battle-after-using-bad-grammar-to-deny-passenger-400-3437785
-https://www.tomshardware.com/tech-industry/manufacturing/former-samsung-employee-sentenced-to-eight-years-in-prison-over-alleged-cxmt-information-leak-suspects-family-states-he-was-tipping-off-south-korean-intelligence-on-leaked-samsung-technologies-from-chinese-memory-maker
 https://www.techpowerup.com/355904/fsp-group-unveils-the-enerxcube-450-m-550-m-all-in-one-psu-plus-bbu
 https://wccftech.com/intel-ceo-lip-bu-tans-execution-is-leading-to-intact-foundry-business-performance-says-analyst-with-14a-chip-tech-on-track-for-2028-production
 https://www.techradar.com/pro/meta-is-bringing-in-ai-token-budgets-for-its-employees-as-it-tries-to-rein-in-huge-costs
@@ -2498,3 +2496,5 @@ https://www.gamespot.com/articles/onimusha-way-of-the-sword-perfectly-captured-w
 https://insider-gaming.com/lol-esports-players-to-watch-in-2027
 https://www.techpowerup.com/356254/samsung-to-showcase-new-odyssey-gaming-monitor-lineup-at-ces-2027
 https://www.guru3d.com/story/moore-threads-demonstrates-mtagr-ai-upscaling-and-frame-generation-for-gaming
+https://wccftech.com/star-citizen-full-focus-after-squadron-42-rtgi-maelstrom
+https://www.guru3d.com/story/intel-nova-lake-npu-leak-points-to-77-tops-and-50-mhz-tuning-steps
