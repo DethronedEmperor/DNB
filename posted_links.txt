@@ -1,4 +1,3 @@
-https://www.ign.com/articles/how-metro-2039s-post-apocalyptic-guns-are-built-to-actually-work-ign-first
 https://www.gamespot.com/articles/ive-stopped-robbing-banks-in-gta-6-to-become-a-dressmaker-and-you-can-too-now-that-its-cheaper-than-ever
 https://www.pcgamer.com/games/vr/thief-vr-developer-entered-administration-after-making-gbp100-000-instead-of-the-gbp2-million-it-expected
 https://www.rockpapershotgun.com/undertale-and-spelunky-engine-builders-gamemaker-lay-off-staff-citing-need-to-change-our-business-model
@@ -2498,3 +2497,4 @@ https://www.techpowerup.com/356244/asus-acer-and-msi-inventories-jump-nearly-140
 https://www.techpowerup.com/356246/moore-threads-shows-off-its-own-dlss-rival-called-mtagr
 https://www.techradar.com/computing/websites-apps/nyt-strands-today-answers-hints-30-december-2026
 https://www.techradar.com/computing/websites-apps/quordle-today-answers-clues-30-december-2026
+https://www.techradar.com/pro/deepseeks-latest-open-weight-ai-tops-hacking-benchmark-with-a-23-cent-break-in-but-13-frontier-models-refused-to-attack
