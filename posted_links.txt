@@ -1,6 +1,3 @@
-https://www.techpowerup.com/355919/amds-22-core-zen-6-medusa-point-apu-shows-up-in-geekbench
-https://www.ign.com/articles/roblox-giftsplosion-returns-with-free-avatar-items-until-the-end-of-december
-https://www.ign.com/articles/rockstar-teams-up-with-sideshow-for-gta-6-collectibles-rsvp-list-now-open
 https://www.techpowerup.com/355920/modder-gets-nvidia-frame-warp-running-alongside-6x-multi-frame-generation
 https://www.techradar.com/pro/nvidia-will-halt-gpu-sales-to-some-regional-cloud-providers-as-jensen-huang-says-chipmaker-will-instead-provide-integrated-computer-systems
 https://www.ign.com/articles/avengers-doomsday-who-died-every-death
@@ -2498,3 +2495,6 @@ https://www.tomshardware.com/pc-components/gpus/early-moore-threads-s180-rt-perf
 https://www.techpowerup.com/354975/chosfox-teases-geonix-plus-50-wireless-mechanical-keyboard-with-unorthodox-ortholinear-and-row-staggered-layouts
 https://www.kitguru.net/peripherals/keyboards/joao-silva/wooting-announces-full-size-100he-gaming-keyboard-for-q4-2027
 https://www.techradar.com/how-to-watch-the-secret-genius-of-the-traitors-online
+https://www.techpowerup.com/356268/indies-and-old-games-continued-to-be-the-steam-decks-most-popular-games-in-2026
+https://wccftech.com/intel-16-core-ultra-9-4950h-cpu-surfaces-on-geekbench
+https://www.kitguru.net/peripherals/monitors/joao-silva/samsung-unveils-2027-odyssey-gaming-monitors-with-refresh-rates-up-to-720hz
