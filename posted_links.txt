@@ -1,6 +1,3 @@
-https://www.techpowerup.com/355882/intel-releases-arc-gpu-graphics-drivers-101-9263-beta
-https://wccftech.com/consumer-memory-nand-ssd-spot-prices-fall-returning-to-levels-seen-a-year-ago
-https://www.techradar.com/computing/laptops/lenovo-legion-7n-leaked-first-gaming-laptop-powered-by-nvidia-rtx-spark-could-be-another-nail-in-the-coffin-for-discrete-gpus
 https://overclock3d.net/news/software/squadron-42-receives-updated-pc-system-requirements-on-steam
 https://www.ign.com/articles/stage-fright-from-the-overcooked-team-is-my-new-favorite-2-player-mandatory-co-op-game-ign-preview
 https://www.gamespot.com/articles/china-gta-6-ban-expands-after-taiwan-flag-controversy
@@ -2498,3 +2495,6 @@ https://www.kitguru.net/gaming/mustafa-mahmoud/kitguru-games-cyberpunk-2-wishlis
 https://www.guru3d.com/download/onexplayer-3-evangelion-edition-opens-preorders-with-arc-g3-extreme-and-a-2-tb-ssd
 https://www.dexerto.com/gta/gta-6-has-secretly-made-relationship-system-even-harder-in-new-update-3440142
 https://www.techradar.com/pro/most-london-businesses-expect-big-profits-in-2027-with-ai-playing-a-key-role
+https://www.ign.com/articles/gta-6-players-are-making-maps-and-studying-cut-content-to-predict-potential-single-player-dlc
+https://wccftech.com/leaked-cpu-z-screenshot-confirms-16324-core-configuration-for-flagship-ultra-9-4990x-bfc
+https://www.techradar.com/cameras/i-tested-the-hoverair-versa-the-handheld-camera-that-transforms-into-a-drone-in-seconds-and-sadly-i-found-that-its-footage-stays-grounded
