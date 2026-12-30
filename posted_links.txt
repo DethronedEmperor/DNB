@@ -1,9 +1,3 @@
-https://www.pcgamer.com/games/grand-theft-auto/gta-6-mods
-https://insider-gaming.com/doctor-doom-cyclops-skin-fortnite
-https://www.dexerto.com/food/universal-studios-reveals-cup-noodles-popcorn-bucket-that-makes-you-wait-three-minutes-to-eat-3437815
-https://www.tomshardware.com/monitors/gaming-monitors/lgs-45-inch-tandem-oled-pumps-peak-brightness-to-1700-nits-ultragear-45gx950c-boasts-5k2k-resolution-and-an-ai-powered-assistant
-https://wccftech.com/developer-fixes-nvidia-physxs-longstanding-single-core-cpu-bottleneck-delivering-performance-that-can-even-surpass-gpu-accelerated-physx
-https://www.techradar.com/entertainment/tv-shows/how-to-watch-epstein-secrets-power-and-lies
 https://www.ign.com/articles/the-duskbloods-will-be-fortnite-for-goths-and-deep-sea-divers
 https://www.dexerto.com/gaming/sony-pumps-cigarette-smoke-into-ps5s-to-test-them-and-always-uses-the-same-brand-3437841
 https://www.techradar.com/computing/cyber-security/chinese-2fa-app-promotes-use-with-us-and-uk-government-portals
@@ -2498,3 +2492,9 @@ https://www.techradar.com/entertainment/how-to-watch/the-25-best-tv-shows-coming
 https://www.ign.com/articles/hogwarts-legacy-map-and-guide-your-comprehensive-companion-tool
 https://www.dexerto.com/gaming/free-browser-game-tests-how-well-you-remember-random-events-from-2026-3440202
 https://www.techradar.com/health-fitness/fitness-trackers/from-apple-watches-to-smart-rings-wearables-in-2027-are-becoming-ai-voice-recorders-and-im-not-sure-whos-asking-for-this
+https://www.ign.com/articles/the-biggest-tv-shows-coming-to-every-streaming-service-in-2027
+https://www.pcgamer.com/games/pc-gamer-chief-cozy-officer-lauren-mortons-top-10-games-of-2026
+https://www.eurogamer.net/steam-best-of-2026-most-played-top-sellers
+https://www.dexerto.com/gaming/ai-discovers-super-mario-bros-glitch-to-beat-41-year-old-nes-game-in-under-a-minute-3440205
+https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-researcher-claims-to-have-completely-solved-the-kv-cache-problem-with-10x-savings-lastkvs-memory-cut-is-conditionally-valid-but-the-post-follows-a-trend-of-hype
+https://www.techradar.com/audio/earbuds-airpods/bose-noise-cancelling-wired-earbuds-vs-sennheiser-cx-80u
