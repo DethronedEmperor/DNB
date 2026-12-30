@@ -1,6 +1,3 @@
-https://www.techpowerup.com/355904/fsp-group-unveils-the-enerxcube-450-m-550-m-all-in-one-psu-plus-bbu
-https://wccftech.com/intel-ceo-lip-bu-tans-execution-is-leading-to-intact-foundry-business-performance-says-analyst-with-14a-chip-tech-on-track-for-2028-production
-https://www.techradar.com/pro/meta-is-bringing-in-ai-token-budgets-for-its-employees-as-it-tries-to-rein-in-huge-costs
 https://www.ign.com/articles/gta-6-us-sales-performance-revealed-ps5-and-xbox-series-x-and-s-boost-confirmed
 https://www.gamespot.com/articles/witcher-4-dev-in-awe-of-gta-6-wont-try-to-replicate-it
 https://www.pcgamer.com/games/the-witcher/the-witcher-4-wont-ignore-the-the-witcher-3s-multiple-endings-we-have-a-solution-to-that
@@ -2498,3 +2495,6 @@ https://www.techpowerup.com/356254/samsung-to-showcase-new-odyssey-gaming-monito
 https://www.guru3d.com/story/moore-threads-demonstrates-mtagr-ai-upscaling-and-frame-generation-for-gaming
 https://wccftech.com/star-citizen-full-focus-after-squadron-42-rtgi-maelstrom
 https://www.guru3d.com/story/intel-nova-lake-npu-leak-points-to-77-tops-and-50-mhz-tuning-steps
+https://www.techpowerup.com/356255/moore-threads-mtt-s180-3dmark-speedway-test-puts-it-at-rtx-5060-performance-level
+https://wccftech.com/nvidia-patents-ai-controlled-swiveling-coolant-nozzles-to-snipe-hotspots-that-liquid-baths-miss-preventing-server-meltdowns
+https://www.guru3d.com/story/liquidhaus-iso-xl-builds-a-open-chassis-around-a-540-mm-radiator
