@@ -1,7 +1,3 @@
-https://www.techradar.com/entertainment/football/fleetwood-vs-everton-free-carabao-cup-2026-27-quarter-final
-https://insider-gaming.com/until-dawn-2-out-of-development-getting-ready-for-physical-release
-https://www.gematsu.com/2026/12/everholm-coming-to-ps5-xbox-series-and-switch-on-january-7-2027
-https://www.techpowerup.com/355907/retail-ddr5-keeps-climbing-despite-sharp-drop-in-server-memory-prices
 https://wccftech.com/windows-7-boots-on-32-year-old-intel-dx4-100mhz-cpu-256mb-ram
 https://www.techradar.com/pro/security/hackers-hide-malware-in-hugging-face-ai-models-to-gain-remote-access-to-victims-computers-experts-warn-users-to-check-every-pickle-file-you-download-from-a-third-party-before-loading-it
 https://www.techradar.com/pro/wikipedia-owner-says-ai-caused-its-hardware-bills-to-triple-in-a-year-wikimedia-now-says-its-spending-millions-on-hardware-purchases-alone
@@ -2498,3 +2494,7 @@ https://www.gematsu.com/2026/12/arcade-archives-kung-fu-taikun-launches-december
 https://www.dexerto.com/entertainment/youtuber-any-austin-responds-to-criticism-for-using-ai-to-make-gta-6-bus-app-3440162
 https://wccftech.com/nvidia-sli-reportedly-unlocked-on-geforce-rtx-50-series-gpus-dual-rtx-5090s-secure-third-place-in-3dmark-hall-of-fame
 https://www.techradar.com/audio/dab-radios/pure-elan-sleep-dab-radio-review
+https://www.pcgamer.com/games/pc-gamers-most-read-news-stories-of-2026-fallout-layoffs-crime-and-more-fallout
+https://insider-gaming.com/insider-gamings-best-fighting-game-of-the-year-2026
+https://www.gematsu.com/2026/12/meccha-chameleon-sales-top-22-09-million
+https://www.techradar.com/pro/security/red-hat-takes-ansible-galaxy-down-following-suspected-security-breach
