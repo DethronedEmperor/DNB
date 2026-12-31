@@ -1,5 +1,3 @@
-https://www.ign.com/articles/avengers-doomsday-bizarre-steve-rogers-twist-explained
-https://www.gamespot.com/articles/james-bond-and-lara-croft-in-the-same-game-never-say-never-io-says
 https://www.pcgamer.com/games/action/a-first-light-sequel-is-in-the-works-and-io-interactive-is-making-it
 https://insider-gaming.com/gta-6-exploit-allows-players-to-register-a-tank
 https://wccftech.com/nvidia-geforce-rtx-3070-ti-returns-at-544-in-china-cheaper-than-rtx-5060-ti-but-pricier-than-rtx-5060
@@ -2498,3 +2496,5 @@ https://www.videogameschronicle.com/features/mega-man-dual-override-is-giving-fa
 https://www.tomshardware.com/tech-industry/policy/whistleblower-claims-supermicro-ceo-knew-about-bribes-in-ai-gpu-smuggling-scheme-nvidia-inspector-allegedly-paid-off-while-middlemen-offered-colleagues-up-to-usd100-000-to-look-the-other-way-as-illicit-sales-continued-for-years
 https://www.techradar.com/science/stargazing/ive-tried-unistellars-best-smart-telescope-and-binoculars-here-are-5-reasons-why-id-pick-one-over-the-other-for-stargazing
 https://overclock3d.net/news/gpu-displays/samsung-teases-its-4k-360hz-odyssey-oled-g8-ahead-of-ces-2027
+https://www.tomshardware.com/pc-components/ssds/lexar-nq780-2tb-ssd-review
+https://www.techradar.com/pro/microsoft-wants-to-take-security-software-out-of-the-windows-kernel-but-will-that-just-raise-a-whole-new-world-of-problems
