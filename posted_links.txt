@@ -1,7 +1,3 @@
-https://wccftech.com/uc-berkeley-freetoken-753b-single-gpu
-https://www.techradar.com/pro/readiness-will-be-determined-by-more-than-technical-capability-new-report-warns-businesses-are-ploughing-forward-with-ai-deployment-whether-theyre-ready-or-not
-https://www.pcgamer.com/gaming-industry/rand-miller-creator-of-myst-is-retiring-from-cyan-worlds
-https://www.videogameschronicle.com/guide/gta-6-fastest-car-truffade-thrax-vehicle-location
 https://www.rockpapershotgun.com/denshattacks-biggest-update-in-months-adds-rhythm-showdown-mode-a-musical-note-matcher-based-on-the-campaigns-guitar-hero-tribute-level
 https://www.dexerto.com/gta/gta-5-michael-actor-says-gta-6s-story-is-much-better-than-his-game-3437948
 https://www.tomshardware.com/tech-industry/artificial-intelligence/voyage-ais-open-source-compressor-uses-a-small-llm-to-shrink-1gb-of-ai-agent-logs-to-about-69mb-in-minutes-on-one-nvidia-h100-gzip-leaves-about-233mb-but-finishes-in-seconds
@@ -2498,3 +2494,7 @@ https://www.guru3d.com/story/intel-core-ultra-9-4950h-leak-puts-16core-nova-lake
 https://www.techpowerup.com/356284/used-ddr4-memory-prices-plummet-in-china-some-modules-down-over-70
 https://wccftech.com/infamous-native-pc-port-278-fps-dlss-fsr
 https://www.guru3d.com/download/hwmonitor-download
+https://insider-gaming.com/nyt-connections-hints-solutions-december-31-1299
+https://www.rockpapershotgun.com/the-seventh-rps-christmas-cracker-2026
+https://www.dexerto.com/twitch/asmongold-wants-twitch-to-ban-24-7-rerun-streams-calling-them-harmful-3440430
+https://www.guru3d.com/story/onexplayer-3-evangelion-edition-opens-preorders-with-arc-g3-extreme-and-2-tb
