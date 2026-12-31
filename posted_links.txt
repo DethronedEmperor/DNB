@@ -1,9 +1,3 @@
-https://www.dexerto.com/gaming/witcher-4-devs-say-red-dead-redemption-2-is-their-big-inspiration-not-gta-6-3437945
-https://www.tomshardware.com/tech-industry/artificial-intelligence/mistral-5-flash-vies-for-the-crown-as-top-open-ai-model-outside-china-with-nvidias-help-smaller-95b-nano-fits-on-a-single-h100-and-beats-mistrals-own-1t-flagship
-https://wccftech.com/microsoft-says-some-windows-11-users-may-have-to-reinstall-the-operating-system-just-to-get-security-updates-working-again
-https://www.techradar.com/pro/the-fridge-hack-wake-up-call-why-connected-infrastructure-needs-constant-protection
-https://overclock3d.net/news/gpu-displays/amd-wont-unveil-rdna-5-at-ces-leaker-claims
-https://www.tomshardware.com/tech-industry/policy/senate-summons-nvidia-board-members-and-general-counsel-in-chip-smuggling-probe-bis-boss-jeffrey-kessler-also-called-to-give-testimony
 https://www.techpowerup.com/355929/tp-link-systems-changes-its-name-to-arqorem
 https://wccftech.com/custom-c-cuda-engine-nibbler-pushes-qwen4-35b-to-1249-tokens-per-second-on-nvidias-rtx-spark-windows-on-arm-laptops-up-to-15x-faster-than-llama-cpp
 https://www.techradar.com/pro/nearly-all-firms-are-failing-to-properly-govern-their-ai-agents-experts-warn-you-are-handing-over-the-keys-to-the-kingdom-without-any-supervision
@@ -2498,3 +2492,9 @@ https://www.techradar.com/televisions/blu-ray/4k-blu-ray-player-upstart-krovatar
 https://www.ign.com/articles/gta-6-kordell-actor-michael-jai-white-clarifies-video-games-waste-of-time
 https://www.dexerto.com/elden-ring/elden-ring-director-had-the-cast-watch-him-play-the-game-as-prep-for-movie-3440435
 https://www.techradar.com/phones/google-pixel-phones/certain-google-pixel-phones-are-about-to-lose-a-big-camera-feature-and-youve-only-got-a-month-left-to-use-it-before-its-gone-for-good
+https://www.ign.com/articles/werwulf-refused-certification-in-india
+https://www.pcgamer.com/hardware/pc-gamer-hardware-awards-2026-all-the-best-hardware-from-whats-been-a-tough-year-for-pc-gamers
+https://insider-gaming.com/nudist-rooftop-bar-gta-6-calique-bar-location
+https://www.tomshardware.com/pc-components/storage/micron-swaps-eight-year-old-2tb-sata-ssd-for-a-4tb-pcie-5-0-crucial-t710-worth-usd794-customer-endures-57-day-rma-ordeal-and-contacts-regulators-to-get-warranty-honored
+https://wccftech.com/nvidia-dlss-5-on-your-entire-windows-desktop-neuralscreen-3-0-brings-improved-neural-rendering-and-up-to-6x-frame-generation
+https://www.techradar.com/televisions/home-theater/im-swapping-my-5-1-2-surround-setup-for-the-airpods-max-in-2027-because-im-blown-away-by-their-spatial-audio-and-dynamic-head-tracking
