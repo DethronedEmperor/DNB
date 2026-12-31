@@ -1,7 +1,3 @@
-https://www.techradar.com/audio/audio-streaming/new-study-proves-that-ai-models-are-still-terrible-at-identifying-just-about-anything-to-do-with-music-and-some-of-the-results-are-hilarious
-https://www.pcgamer.com/hardware/processors/holy-crap-that-intel-chip-is-mostly-cache-now-i-guess-someone-finally-told-them-we-like-amds-x3d-processors
-https://www.videogameschronicle.com/guide/gta-6-fastest-car-fathom-fr36-vehicle-location
-https://insider-gaming.com/best-mobile-esports-games-ranked
 https://www.rockpapershotgun.com/star-wars-galactic-racer-let-me-finally-live-my-dream-of-driving-intergalactic-junk-heaps
 https://www.dexerto.com/tv-movies/black-panther-star-says-doomsday-cut-lots-of-fight-scenes-talk-to-the-studio-3437961
 https://www.tomshardware.com/peripherals/controllers-gamepads/massive-37-percent-price-cut-lets-you-step-into-sim-racing-with-logitechs-racing-wheel-and-pedal-set-g29-and-g920-are-both-on-sale-making-an-ideal-christmas-gift
@@ -2498,3 +2494,7 @@ https://insider-gaming.com/games-that-should-be-esports-in-2027
 https://wccftech.com/nvidia-taps-jensen-huangs-supply-chain-playbook-again-by-throwing-6-1-billion-at-samsung-for-dedicated-ai-chip-fc-bga-lines-leaving-amd-broadcom-searching-for-scraps
 https://www.techradar.com/vpn/vpn-privacy-security/telegram-blackouts-australias-age-checks-and-a-1-200-percent-surge-how-2026-turned-vpns-from-a-privacy-niche-into-a-global-reflex
 https://www.techradar.com/transport/dash-cams/i-stopped-getting-stupid-speeding-tickets-with-ooonos-new-co-driver-no3-and-its-tiny-screen-makes-a-surprisingly-big-difference
+https://www.dexerto.com/gta/gta-6-actor-responds-to-backlash-for-calling-gaming-a-waste-of-time-3440437
+https://www.tomshardware.com/tech-industry/space/elon-musks-spacex-reveals-605-satellite-lunarlink-constellation-to-bring-high-speed-internet-to-the-moon-lunar-satellite-constellation-would-connect-to-starlink-using-optical-links
+https://wccftech.com/final-fantasy-vii-rebirth-shader-injector-3-0-reworked-ssgi-final-fantasy-vii-revelation
+https://www.techradar.com/tablets/ereaders/the-amazon-kindle-scribe-was-a-revelation-for-me-in-2026-here-are-5-ways-it-could-help-you-get-organized-this-year
