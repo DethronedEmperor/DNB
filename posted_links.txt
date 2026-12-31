@@ -1,8 +1,3 @@
-https://www.techpowerup.com/355929/tp-link-systems-changes-its-name-to-arqorem
-https://wccftech.com/custom-c-cuda-engine-nibbler-pushes-qwen4-35b-to-1249-tokens-per-second-on-nvidias-rtx-spark-windows-on-arm-laptops-up-to-15x-faster-than-llama-cpp
-https://www.techradar.com/pro/nearly-all-firms-are-failing-to-properly-govern-their-ai-agents-experts-warn-you-are-handing-over-the-keys-to-the-kingdom-without-any-supervision
-https://wccftech.com/playstation-6-ray-tracing-boost-sony-patent-game-specific-denoisers-dlss-ray-reconstruction-equivalent
-https://www.techradar.com/pro/can-ai-help-retailers-stay-one-step-ahead-of-cybercriminals
 https://www.pcgamer.com/games/fps/destiny-2-restoration-projects-cease-development-after-meeting-with-bungie-to-discuss-the-games-future-this-is-something-we-have-chosen-to-do-out-of-our-own-volition
 https://www.tomshardware.com/pc-components/dram/chinese-ai-hyperscalers-seek-to-reduce-memory-purchases-under-long-term-commitments-3d-nand-and-dram-demand-sinks-due-to-tight-us-chip-export-restrictions
 https://wccftech.com/tales-of-the-abyss-reprise-live-gameplay-world-interactivity-tataroo-valley-skits
@@ -2498,3 +2493,8 @@ https://insider-gaming.com/nudist-rooftop-bar-gta-6-calique-bar-location
 https://www.tomshardware.com/pc-components/storage/micron-swaps-eight-year-old-2tb-sata-ssd-for-a-4tb-pcie-5-0-crucial-t710-worth-usd794-customer-endures-57-day-rma-ordeal-and-contacts-regulators-to-get-warranty-honored
 https://wccftech.com/nvidia-dlss-5-on-your-entire-windows-desktop-neuralscreen-3-0-brings-improved-neural-rendering-and-up-to-6x-frame-generation
 https://www.techradar.com/televisions/home-theater/im-swapping-my-5-1-2-surround-setup-for-the-airpods-max-in-2027-because-im-blown-away-by-their-spatial-audio-and-dynamic-head-tracking
+https://www.ign.com/articles/pragmata-director-says-its-up-to-the-player-to-decide-whether-to-accept-diana-as-a-real-person-reveals-his-stance
+https://www.gamespot.com/articles/ive-spent-a-decade-playing-vr-games-and-this-20-bundle-is-ridiculously-good
+https://www.dexerto.com/gta/gta-rp-trademark-for-gta-6-uncovered-with-expansion-packs-and-more-mentioned-3440446
+https://wccftech.com/review/acemagic-f5a-amd-ryzen-ai-9-hx-470-mini-pc-review
+https://www.techradar.com/health-fitness/fitness-trackers/coros-pace-4-pro-review-this-smartwatch-is-full-to-the-bezels-with-useful-features-and-metrics-for-runners
