@@ -1,6 +1,3 @@
-https://www.eurogamer.net/paradox-interactive-ai-mandate-amidst-fan-backlash
-https://www.dexerto.com/tv-movies/how-avengers-doomsday-uses-comic-book-concept-to-set-up-secret-wars-3438050
-https://www.tomshardware.com/pc-components/gpus/nvidias-rtx-3070-ti-is-officially-back-from-the-dead-in-a-limited-run-and-it-costs-more-than-the-rtx-5060
 https://www.techradar.com/ai-platforms-assistants/chatgpt/chatgpt-just-got-a-new-voice-model-that-can-see-listen-and-speak-all-at-the-same-time-on-ios-and-android
 https://www.ign.com/articles/see-why-citizen-stardust-is-one-of-2027s-most-hyped-new-comics
 https://www.gamespot.com/videos/007-first-light-devs-rank-bond-villians
@@ -2498,3 +2495,6 @@ https://www.tomshardware.com/tech-industry/artificial-intelligence/metas-ai-chie
 https://www.techradar.com/gaming/gone-but-not-forgotten-6-video-games-we-lost-in-2026
 https://www.kitguru.net/gaming/matthew-wilson/kitguru-games-the-best-games-of-2026
 https://www.techradar.com/pro/nice-work-if-you-can-get-it-samsung-semiconductor-employees-receive-a-100-bonus-on-their-base-salary-for-the-second-half-year-in-a-row
+https://www.ign.com/articles/lgs-xboom-bounce-core-portable-bluetooth-speaker-hits-its-lowest-price-yet
+https://www.kitguru.net/gaming/joao-silva/apex-compute-releases-anr-0-2-0-with-upscaling-and-frame-generation-for-nvidia-amd-and-intel-gpus
+https://www.techradar.com/how-to-watch-jools-annual-hootenanny-2026-online
