@@ -1,7 +1,3 @@
-https://www.tomshardware.com/tech-industry/artificial-intelligence/researchers-use-ai-to-piece-together-a-millennia-old-babylonian-text-120-recovered-lines-suggest-the-epic-may-be-propaganda
-https://www.techpowerup.com/355935/samsung-and-nvidia-collaborate-to-bring-hdr10-gaming-to-nvidia-geforce-now
-https://www.techradar.com/pro/security/czech-government-shuts-down-key-it-systems-to-contain-possible-cyberattack
-https://www.gamespot.com/articles/nexus-mods-has-a-message-for-gta-6-eager-modding-community-chill
 https://www.pcgamer.com/software/ai/epic-games-exec-doubles-down-on-an-ai-generated-gta-6-tier-game-taking-only-a-few-months-to-make-by-early-2027-you-want-a-small-ai-pilled-core-team-of-people
 https://www.rockpapershotgun.com/ps1-classic-rpg-alundra-finally-hits-pc-as-a-cynical-cash-in-mired-in-accusations-of-generative-ai-use-and-creative-theft
 https://www.dexerto.com/league-of-legends/g2-caps-determined-to-make-worlds-dream-a-reality-with-rebuilt-roster-3437976
@@ -2498,3 +2494,7 @@ https://www.tomshardware.com/tech-industry/semiconductors/silver-smuggling-seizu
 https://www.techradar.com/phones/always-getting-interrupted-by-phone-calls-this-new-app-tells-your-friends-and-family-when-youre-actually-free-to-talk
 https://www.tomshardware.com/tech-industry/data-centers/smuggling-operation-sets-fire-to-data-center-as-part-of-ploy-to-move-nvidia-ai-chips-into-china-chips-allegedly-sold-at-a-50-percent-markup-fire-erases-paper-trail
 https://wccftech.com/square-enix-final-fantasy-vi-remastered-true-widescreen-support-gba-exclusive-content
+https://www.tomshardware.com/pc-components/gpus/gtx-1650-owner-unlocks-full-rtx-2070-core-count-from-salvaged-tu106-silicon-on-budget-card-software-tool-takes-card-from-896-to-2-304-cuda-cores-and-wakes-up-dormant-tensor-cores
+https://wccftech.com/are-frontier-ai-models-getting-dumber-gpt-6-3-astra-gemini-neon-claude-users-report-sharp-quality-drops-with-some-evidence-to-back-them-up
+https://www.techradar.com/pro/the-game-has-never-looked-better-how-the-nba-is-joining-forces-with-aws-to-make-the-basketball-fan-experience-more-exciting-and-immersive-than-ever
+https://overclock3d.net/news/gpu-displays/nvidia-sli-is-back-overclockers-enable-unofficial-sli-support-on-a-geforce-rtx-5090
