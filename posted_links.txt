@@ -1,6 +1,3 @@
-https://www.techradar.com/seasonal-sales/20-last-minute-deals-worth-shopping-before-christmas-including-macbooks-iphones-the-dell-xps-13-lg-oled-tvs-and-more
-https://www.ign.com/articles/avengers-doomsday-breaks-box-office-record-with-75-million-in-previews
-https://insider-gaming.com/nyt-connections-hints-solutions-december-19-1287
 https://www.tomshardware.com/pc-components/dram/micron-hits-an-eye-watering-86-7-percent-gross-margin-after-a-621-percent-jump-driven-by-increased-memory-pricing-company-is-already-sold-out-for-2027-and-half-of-2028
 https://www.techpowerup.com/355949/kioxia-to-acquire-toshibas-philippine-ssd-assembly-pant
 https://wccftech.com/alienware-m18-r1-174-facebook-marketplace-win
@@ -2498,3 +2495,6 @@ https://www.pcgamer.com/games/mmo/everquest-legends-and-wow-forever-won-over-thi
 https://www.dexerto.com/entertainment/uk-officially-bans-cigarette-sales-to-anyone-born-after-2008-for-life-3441238
 https://www.tomshardware.com/software/windows/librecodec-adds-free-native-windows-support-for-hevc-and-av1-along-with-hundreds-of-video-image-and-audio-formats-software-can-also-act-as-a-drop-in-replacement-for-community-codec-packs
 https://overclock3d.net/news/software/payday-3-is-now-available-for-free-on-pc
+https://insider-gaming.com/nyt-connections-hints-solutions-january-1-1300
+https://www.tomshardware.com/pc-components/gpu-drivers/open-source-driver-supports-using-nvidia-and-amd-gpus-with-apple-m4-windfall-metal-driver-demoed-pairing-macbook-air-m4-with-rtx-pro-6000-egpu-rivaling-m5-ultra-mac-studio-performance-in-some-workloads
+https://www.techradar.com/phones/google-pixel-phones/happy-new-year-google-celebrates-by-pushing-up-the-price-of-the-pixel-11-worldwide-heres-how-much-youll-have-to-pay-now
