@@ -1,6 +1,3 @@
-https://www.techradar.com/computing/websites-apps/nyt-strands-today-answers-hints-18-december-2026
-https://www.guru3d.com/story/amd-runs-deepseek-v41-flash-on-ryzen-ai-max-pro-495-with-192gb-memory
-https://www.techradar.com/entertainment/cycling/scheldecross-antwerpen-free-uci-cyclo-cross-world-cup-2026-27
 https://www.techradar.com/home/multi-cookers/smeg-multigrill-review
 https://www.dexerto.com/league-of-legends/league-of-legends-player-banned-after-letting-ai-win-a-match-for-him-3438131
 https://www.kitguru.net/tech-news/competitions/matthew-wilson/kitguru-advent-calendar-day-19-win-one-of-two-deepcool-prizes
@@ -2498,3 +2495,6 @@ https://www.techradar.com/entertainment/streaming/how-much-useless-simpsons-triv
 https://www.techradar.com/pro/vrooom-a-google-engineers-cpu-only-vulkan-driver-gets-its-first-release-and-a-warning-label
 https://insider-gaming.com/spt-shut-down-battlestate-cease-and-desist
 https://www.techradar.com/entertainment/american-football/watch-rose-bowl-2026-texas-vs-wake-forest-cfp-quarter-final
+https://insider-gaming.com/xbox-ceo-asha-sharma-video-game-ai-2027-post
+https://wccftech.com/samsung-is-phasing-out-its-p-die-ddr5-memory-in-favor-of-newer-q-die-modules-with-final-shipments-set-for-march-2027-per-apacer-memo
+https://www.techradar.com/pro/huawei-looks-to-swerve-asml-tool-restrictions-with-its-own-patented-euv-technology
