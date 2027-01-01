@@ -1,7 +1,3 @@
-https://www.pcgamer.com/games/survival-crafting/dean-hall-has-a-new-submarine-management-game-out-and-a-new-games-platform-to-launch-it-on
-https://www.techpowerup.com/355956/graphics-card-shipments-in-china-drop-56-year-over-year-as-prices-stay-high
-https://www.techradar.com/pro/wow-msis-2tb-spatium-m560-pcie-5-0-ssd-delivers-impressive-storage-performance-for-under-usd280-massively-undercutting-the-competition
-https://www.ign.com/articles/endgame-how-the-fk-did-i-miss-that-samuel-l-jackson-doesnt-know-why-marvel-left-nick-fury-out-of-avengers-movies-like-doomsday-either
 https://www.dexerto.com/entertainment/sea-lion-wanders-onto-california-highway-before-relaxing-on-someones-couch-3438110
 https://www.techradar.com/ai-platforms-assistants/claude/this-is-one-of-the-defining-moments-in-human-history-anthropic-cofounder-on-how-whats-coming-in-ai-might-feel-like-10-times-this-year
 https://www.ign.com/articles/physical-media-sales-are-the-highest-theyve-been-in-years-amid-playstations-decision-to-kill-discs-in-2028
@@ -2498,3 +2494,7 @@ https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropics-on
 https://overclock3d.net/news/gpu-displays/samsung-unveils-huge-42-inch-oled-gaming-monitor-ahead-of-ces
 https://wccftech.com/massive-95b-482b-ai-models-can-now-run-on-a-single-rtx-5090-but-theres-a-big-difference-in-how-they-use-your-pcs-memory
 https://www.dexerto.com/gaming/hidden-crypto-miner-runs-on-laptop-for-817-days-and-survives-a-windows-reinstall-3441329
+https://www.ign.com/articles/best-deals-for-january-1-2027
+https://www.dexerto.com/entertainment/google-investigates-after-fake-five-star-reviews-turn-a-puddle-into-a-global-tourist-attraction-3441335
+https://wccftech.com/huawei-ascend-960-chip-three-quarters-ahead-of-schedule
+https://www.techradar.com/phones/samsung-phones/5-features-the-samsung-galaxy-s27-ultra-needs-to-steal-from-the-competition
