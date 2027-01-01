@@ -1,9 +1,3 @@
-https://www.techpowerup.com/355949/kioxia-to-acquire-toshibas-philippine-ssd-assembly-plant
-https://www.techradar.com/pro/ai-demand-sends-global-server-revenues-booming-with-gpu-accelerated-systems-accounting-for-over-half
-https://www.ign.com/articles/the-3-select-4k-movies-for-33-sale-is-back-at-amazon-december-2026
-https://www.tomshardware.com/pc-components/gpu-drivers/15-year-old-amd-gpus-get-a-vulkan-update-thanks-to-a-lone-valve-developer-select-radeon-hd-7000-and-rx-200-gpus-make-better-use-of-limited-vram-and-get-a-cache-sync-bug-fix
-https://www.ign.com/articles/epic-games-pulls-palworld-from-its-store-and-cancels-fortnite-collab-because-we-messed-something-up
-https://insider-gaming.com/valve-not-accepting-steam-demo-events
 https://www.ign.com/articles/score-this-hsa-eligible-osim-massage-chair-for-half-off
 https://www.techradar.com/pro/security/hackers-claim-they-stole-102-million-records-from-amazon-but-the-company-says-it-hasnt-seen-any-breaches
 https://www.ign.com/articles/vampire-survivors-developer-poncle-suddenly-releases-vampire-party-for-free-on-steam
@@ -2498,3 +2492,9 @@ https://insider-gaming.com/metro-2039-devs-undesirable-russian-government
 https://www.dexerto.com/entertainment/dunkin-is-giving-away-1-million-free-coffees-today-only-how-to-claim-yours-3441223
 https://wccftech.com/amd-pledges-to-continue-its-support-for-am4-in-2027-as-it-aims-to-launch-more
 https://www.techradar.com/entertainment/nfl-week-17-preview-5-must-watch-games-you-cant-miss-this-weekend
+https://www.ign.com/articles/final-fantasy-resonance-map-and-guide-your-100-completion-companion
+https://www.pcgamer.com/games/new-cozy-games-january-2027
+https://www.videogameschronicle.com/news/toshihiro-nagoshi-breaks-silence-after-seeing-his-studio-closed
+https://insider-gaming.com/stalzone-promo-codes-stalcraft-codes
+https://www.tomshardware.com/tech-industry/artificial-intelligence/googles-tpus-emerge-as-nvidias-chief-rival-in-the-ai-race-with-over-25-percent-of-compute-in-mid-2026-report-claims-the-green-team-slid-slightly-but-still-provided-over-62-percent-of-ai-compute
+https://wccftech.com/windows-11-cryptominer-windowless-cmd-fake-service
