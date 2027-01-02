@@ -1,6 +1,3 @@
-https://www.ign.com/articles/bioshock-creator-ken-levine-not-involved-with-remake-you-cant-really-be-involved-at-a-half-an-hour-level
-https://www.gamespot.com/articles/best-family-friendly-video-games
-https://www.pcgamer.com/games/mmo/my-christmas-list-of-dream-mmos-thatll-probably-never-happen
 https://www.tomshardware.com/monitors/gaming-monitors/asus-rog-strix-xg259qwpg-ace-25-inch-oled-esports-gaming-monitor-review
 https://www.techradar.com/how-to-watch-celebrity-christmas-picture-slam-2026-online
 https://www.ign.com/articles/until-dawn-2-first-impressions-of-sonys-choice-driven-horror-game-sequel-ign-preview
@@ -2498,3 +2495,6 @@ https://www.eurogamer.net/xbox-asha-sharma-ai-superintelligence-new-year-2027
 https://www.tomshardware.com/software/maps/scientists-played-a-driving-game-in-an-fmri-to-fully-map-the-brains-navigation-functions-volunteers-drove-through-a-virtual-city-for-up-to-seven-hours-gpu-accelerated-math-crunched-50gb-of-brain-data-every-10-minutes
 https://www.techradar.com/entertainment/football/watch-liverpool-vs-coventry-free-premier-league-2026-27
 https://www.eurogamer.net/call-of-duty-modern-warfare-4-free-trial-weekend-dmz
+https://insider-gaming.com/nikita-tarkov-head-spt-situation
+https://www.tomshardware.com/tech-industry/cyber-security/source-code-for-first-malware-that-broke-the-internet-finally-uncovered-1988-morris-bug-archive-reveals-six-versions-a-23-minute-self-destruct-bug-and-no-internet-mapping-code
+https://wccftech.com/infamous-first-light-unofficial-pc-port-runs-at-280-fps-on-rtx-4090-at-1440p-features-ray-tracing-dlss-fsr-and-xess
